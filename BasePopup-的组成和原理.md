@@ -1,8 +1,0 @@
-BasePopup主要由两个类组成：`BasePopupWindow`和`PopupWindowProxy`
-
-BasePopup并不像其他库一样固定好样式，new出来然后按照给定的有限的Api来实现一个PopupWindow，BasePopup本质上来说只是一个抽象类，里面封装了大量的计算辅助，跟子类约束好极少的几个抽象方法，子类仅需要实现对应的约束方法就可以轻松实现一个自由定制的PopupWindow。如果按照现有的习惯来说，大概就是跟BaseViewHolder与ViewHolder差不多吧。
-
-BasePopup的原理在于要求子类返回Popup的根布局，同时返回该根布局下需要做动画的主体，把动画的启动和监听，状态的控制，位置的信息都交由BasePopup完成，子类仅仅关注的是视图上的变化和事件的响应，无需过多的关注位置，状态等。
-
-总的来说，BasePopup要求您返回一个根布局（一般情况下，根布局仅仅用做Mask蒙层用），该布局里面应该要包括展示的主体（换个角度来说，该主体才是真正的Popup内容），BasePopup会根据这两个布局进行动画事件等调度，减少重复性和不必要关注的工作，达到快速自由实现PopupWindow的目的。
-
