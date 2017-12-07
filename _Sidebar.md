@@ -11,4 +11,5 @@
     * [Step 1：定制您的xml布局](https://github.com/razerdp/BasePopup/wiki/%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#step-1%E5%AE%9A%E5%88%B6%E6%82%A8%E7%9A%84xml%E5%B8%83%E5%B1%80)
     * [Step 2：继承BasePopupWindow并实现对应约束方法](https://github.com/razerdp/BasePopup/wiki/%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#step-2%E7%BB%A7%E6%89%BFbasepopupwindow%E5%B9%B6%E5%AE%9E%E7%8E%B0%E5%AF%B9%E5%BA%94%E7%BA%A6%E6%9D%9F%E6%96%B9%E6%B3%95)
     * [Step 3：showPopupWindow()](https://github.com/razerdp/BasePopup/wiki/%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#step-3showpopupwindow)
+  * [进阶使用](https://github.com/razerdp/BasePopup/wiki/%E8%BF%9B%E9%98%B6%E4%BD%BF%E7%94%A8)
 
