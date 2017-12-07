@@ -26,17 +26,11 @@
 > | getShowAnimator()/getExitAnimator() |**【protect】** initShowAnimator()/initExitAnimator() | getShowAnimator()/getExitAnimator()将会改为获取进行过初始化的animator |
 
 
- - v1.3.0~v1.8.0：
-在此之间的所有引用，版本号之前都需要添加"v"
+ - v1.3.0~v1.8.0： 在此之间的所有引用，版本号之前都需要添加"v"
+    + 比如 `compile 'com.github.razerdp:BasePopup:v1.8.0'`
 
-比如
-> compile 'com.github.razerdp:BasePopup:v1.8.0'
-
- - v1.8.0之后：
-收到大家的反馈，版本号将会去掉v，只包括数字版本号
-
-比如
-> compile 'com.github.razerdp:BasePopup:1.8.3'
+ - v1.8.0之后：收到大家的反馈，版本号将会去掉v，只包括数字版本号
+    + 比如 `compile 'com.github.razerdp:BasePopup:1.8.3'`
 
  - 1.8.6.1之后，将不再使用Jitpack，转化为Jcenter
 
