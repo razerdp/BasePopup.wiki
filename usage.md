@@ -1,32 +1,3 @@
-### 引用：
-**添加Jitpack到您的root gradle，如果无法导包，一般情况下都是这个原因，请仔细检查**
-
-```xml
-	allprojects {
-		repositories {
-			...
-			maven { url "https://jitpack.io" }
-		}
-	}
-```
-
-
-**添加依赖（请把最新版替换成jitpack标签所示版本）**
-
-[![](https://jitpack.io/v/razerdp/BasePopup.svg)](https://jitpack.io/#razerdp/BasePopup)
-
-```xml
-	dependencies {
-	        compile 'com.github.razerdp:BasePopup:最新版'
-	}
-```
-
-如果无法导包，请按照下面两个方法检查并尝试：
- - 翻墙
- - 确认将Jitpack添加到到您的项目gradle脚本里面（即第一步）
-
----
-
 ### 基本使用方法
 
 正如[README](https://github.com/razerdp/BasePopup/blob/master/README.md)所说，使用BasePopup，您需要至少三步（具体的文档和用例将会在后面的文档中完成）：
