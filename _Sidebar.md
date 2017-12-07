@@ -6,4 +6,6 @@
   * [Download](https://github.com/razerdp/BasePopup/wiki#Download)
   * [库代码原理解析](https://github.com/razerdp/BasePopup/wiki#库代码解析)
 
-* [使用方法](https://github.com/razerdp/BasePopup/wiki/usage)
+* [使用方法](https://github.com/razerdp/BasePopup/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
+  * [基本使用](https://github.com/razerdp/BasePopup/wiki/%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
+
