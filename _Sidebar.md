@@ -1,10 +1,10 @@
 ## 首页
 
 * [关于BasePopup](https://github.com/razerdp/BasePopup/wiki)
-  * [简介](https://github.com/razerdp/BasePopup/wiki#简介)
-  * [版本改动](https://github.com/razerdp/BasePopup/wiki#版本改动)
-  * [Download](https://github.com/razerdp/BasePopup/wiki#Download)
-  * [库代码原理解析](https://github.com/razerdp/BasePopup/wiki#库代码解析)
+  * [简介](https://github.com/razerdp/BasePopup/wiki#%E7%AE%80%E4%BB%8B)
+  * [版本改动](https://github.com/razerdp/BasePopup/wiki#%E7%89%88%E6%9C%AC%E6%94%B9%E5%8A%A8)
+  * [Download](https://github.com/razerdp/BasePopup/wiki#download----)
+  * [库代码原理解析](https://github.com/razerdp/BasePopup/wiki#%E5%BA%93%E4%BB%A3%E7%A0%81%E8%A7%A3%E6%9E%90)
 
 * [使用方法](https://github.com/razerdp/BasePopup/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
   * [基本使用](https://github.com/razerdp/BasePopup/wiki/%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
