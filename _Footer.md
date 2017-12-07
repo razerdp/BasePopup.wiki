@@ -1,0 +1,9 @@
+mail：razerdp123@gmail.com
+
+简书：[羽翼君](http://www.jianshu.com/u/8ff2bb37d791)
+
+其他项目：
+
+ - [FriendCircle](https://github.com/razerdp/FriendCircle)  
+ - [AnimatedPieView](https://github.com/razerdp/AnimatedPieView) 
+ - [StrokeLayouts](https://github.com/razerdp/StrokeLayouts) 
