@@ -15,5 +15,6 @@
     * [动画篇](https://github.com/razerdp/BasePopup/wiki/%E5%8A%A8%E7%94%BB%E7%AF%87)
       * [入场](https://github.com/razerdp/BasePopup/wiki/%E5%8A%A8%E7%94%BB%E7%AF%87#%E5%85%A5%E5%9C%BA%E5%8A%A8%E7%94%BB)
       * [退场](https://github.com/razerdp/BasePopup/wiki/%E5%8A%A8%E7%94%BB%E7%AF%87#%E9%80%80%E5%9C%BA%E5%8A%A8%E7%94%BB)
+    * [位置篇](https://github.com/razerdp/BasePopup/wiki/%E4%BD%8D%E7%BD%AE%E7%AF%87)
 
 
