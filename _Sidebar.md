@@ -13,8 +13,8 @@
     * [Step 3：show！](https://github.com/razerdp/BasePopup/wiki/%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#step-3showpopupwindow)
   * [进阶使用](https://github.com/razerdp/BasePopup/wiki/%E8%BF%9B%E9%98%B6%E4%BD%BF%E7%94%A8)
     * [动画篇](https://github.com/razerdp/BasePopup/wiki/%E5%8A%A8%E7%94%BB%E7%AF%87)
-      * [入场](https://github.com/razerdp/BasePopup/wiki/%E5%8A%A8%E7%94%BB%E7%AF%87#%E5%85%A5%E5%9C%BA%E5%8A%A8%E7%94%BB)
-      * [退场](https://github.com/razerdp/BasePopup/wiki/%E5%8A%A8%E7%94%BB%E7%AF%87#%E9%80%80%E5%9C%BA%E5%8A%A8%E7%94%BB)
+      * [显示](https://github.com/razerdp/BasePopup/wiki/%E5%8A%A8%E7%94%BB%E7%AF%87#%E5%85%A5%E5%9C%BA%E5%8A%A8%E7%94%BB)
+      * [消失](https://github.com/razerdp/BasePopup/wiki/%E5%8A%A8%E7%94%BB%E7%AF%87#%E9%80%80%E5%9C%BA%E5%8A%A8%E7%94%BB)
     * [位置篇](https://github.com/razerdp/BasePopup/wiki/%E4%BD%8D%E7%BD%AE%E7%AF%87)
 
 
