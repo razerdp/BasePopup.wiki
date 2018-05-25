@@ -64,3 +64,20 @@ Api列表
 | ---- | ---- |
 | ![](https://i.imgur.com/nnsBbSq.png) | ![](https://i.imgur.com/ag1k8Ji.gif) |
 | ![](https://i.imgur.com/LPFnrEC.png) | ![](https://i.imgur.com/EGVwTEq.gif) |
+
+### `setBlurBackgroundEnable(boolean, OnBlurOptionInitListener)` and `setBlurOption(PopupBlurOption)`
+ *  应用模糊配置，提供`OnBlurOptionInitListener`进行设置
+ *  关于OptionBlur请查看[OptionBlur wiki]()
+
+| 代码 | 预览 |
+| ---- | ---- |
+| ![](https://i.imgur.com/2hHYmUJ.png) | ![](https://i.imgur.com/8l2EbTB.gif) |
+
+### `setOnBeforeShowCallback(OnBeforeShowCallback)`
+ *  设置PopupWindow显示前的回调。
+   * 返回false即阻止弹窗
+   * 返回true允许弹窗
+
+| 代码 | 预览 |
+| ---- | ---- |
+| ![](https://i.imgur.com/QipP2L8.png) | ![](https://i.imgur.com/4Yr1HVv.gif) |
