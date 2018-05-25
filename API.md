@@ -81,3 +81,13 @@ Api列表
 | 代码 | 预览 |
 | ---- | ---- |
 | ![](https://i.imgur.com/QipP2L8.png) | ![](https://i.imgur.com/4Yr1HVv.gif) |
+
+### `setOffsetX(int)`/`setOffsetY(int)`
+ *  设定x,y位置的偏移量(中心点在popup的左上角)
+ * **一般跟showPopupWindow(View)**方法挂钩，在调用`showPopupWindow(View)`后，默认表现跟`ShowAsDropDown`一致，在anchorView的下方且跟锚点对齐
+ * 对于`Match_Parent`全屏PopupWindow无效
+
+| 代码 | 预览 |
+| ---- | ---- |
+| ![](https://i.imgur.com/56Ou9nd.png) | ![](https://i.imgur.com/i1AGGT2.gif) |
+| ![](https://i.imgur.com/rcBaLyL.png) | ![](https://i.imgur.com/PzC0axe.gif) |
