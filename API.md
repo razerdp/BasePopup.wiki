@@ -56,3 +56,11 @@ Api列表
 | 代码 | 预览 |
 | ---- | ---- |
 | ![](https://i.imgur.com/X4u4EI7.png) | ![](https://i.imgur.com/dZVU4xG.gif) |
+
+### `setBlurBackgroundEnable(boolean)`
+ *  设置PopupWindow弹出时是否模糊背景。
+
+| 代码 | 预览 |
+| ---- | ---- |
+| ![](https://i.imgur.com/nnsBbSq.png) | ![](https://i.imgur.com/ag1k8Ji.gif) |
+| ![](https://i.imgur.com/LPFnrEC.png) | ![](https://i.imgur.com/EGVwTEq.gif) |
