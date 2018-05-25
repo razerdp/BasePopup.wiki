@@ -40,3 +40,13 @@ Api列表
 | ---- | ---- |
 | ![](https://i.imgur.com/dLHPP2w.png) | ![](https://i.imgur.com/dSZGJ8G.gif) |
 | ![](https://i.imgur.com/C9NkfR4.png) | ![](https://i.imgur.com/WgZQzy2.gif) |
+
+### `setPopupWindowFullScreen(boolean)`
+ *  是否允许PopupWindow覆盖屏幕（包含状态栏）
+ * 本方法将会导致输入法屏幕适配失效[setAdjustInputMethod(boolean, int)](https://github.com/razerdp/BasePopup/wiki/API/_edit#setautoshowinputmethodedittext-boolean)，具体表现为无法根据输入法自动腾出位置，
+     * 因为Window.Flag=Full_Screen时，layout管理交由Window而非Activity，两者冲突暂时无解决方案。
+
+| 代码 | 预览 |
+| ---- | ---- |
+| ![](https://i.imgur.com/dLHPP2w.png) | ![](https://i.imgur.com/dSZGJ8G.gif) |
+| ![](https://i.imgur.com/C9NkfR4.png) | ![](https://i.imgur.com/WgZQzy2.gif) |
