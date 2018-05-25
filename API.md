@@ -43,10 +43,16 @@ Api列表
 
 ### `setPopupWindowFullScreen(boolean)`
  *  是否允许PopupWindow覆盖屏幕（包含状态栏）
- * 本方法将会导致输入法屏幕适配失效[setAdjustInputMethod(boolean, int)](https://github.com/razerdp/BasePopup/wiki/API/_edit#setautoshowinputmethodedittext-boolean)，具体表现为无法根据输入法自动腾出位置，
-     * 因为Window.Flag=Full_Screen时，layout管理交由Window而非Activity，两者冲突暂时无解决方案。
+ * 本方法将会导致输入法屏幕适配失效[setAdjustInputMethod(boolean, int)](https://github.com/razerdp/BasePopup/wiki/API#setadjustinputmethodboolean)，具体表现为无法根据输入法自动腾出位置，因为Window.Flag=Full_Screen时，layout管理交由Window而非Activity，两者冲突暂时无解决方案。
 
 | 代码 | 预览 |
 | ---- | ---- |
-| ![](https://i.imgur.com/dLHPP2w.png) | ![](https://i.imgur.com/dSZGJ8G.gif) |
-| ![](https://i.imgur.com/C9NkfR4.png) | ![](https://i.imgur.com/WgZQzy2.gif) |
+| ![](https://i.imgur.com/CdKVGbE.png) | ![](https://i.imgur.com/0OnhRhE.gif) |
+| ![](https://i.imgur.com/ZN1sU7o.png) | ![](https://i.imgur.com/njsPAWT.gif) |
+
+### `setPopupBackgroundColor(int)`
+ *  设置PopupWindow背景颜色，默认颜色为**#8f000000**
+
+| 代码 | 预览 |
+| ---- | ---- |
+| ![](https://i.imgur.com/X4u4EI7.png) | ![](https://i.imgur.com/dZVU4xG.gif) |
