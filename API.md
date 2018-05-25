@@ -1,6 +1,14 @@
 Api列表
 ---
 
+**预览图太小的话可以右键新页面打开图片看大图。**
+
+**预览图太小的话可以右键新页面打开图片看大图。**
+
+**预览图太小的话可以右键新页面打开图片看大图。**
+
+---
+
 ### `setPopupFadeEnable(boolean)`
  * 决定您的PopupWindow是否淡入淡出（针对整个PopupWindow）
 
@@ -24,3 +32,11 @@ Api列表
 | ---- | ---- |
 | ![](https://i.imgur.com/BIYEQxG.png) | ![](https://i.imgur.com/7UBYZy0.gif) |
 | ![](https://i.imgur.com/j3FrUg4.png) | ![](https://i.imgur.com/gUhJnjM.gif) |
+
+### `setBackPressEnable(boolean)`
+ *  是否允许PopupWindow返回键dismiss
+
+| 代码 | 预览 |
+| ---- | ---- |
+| ![](https://i.imgur.com/dLHPP2w.png) | ![](https://i.imgur.com/dSZGJ8G.gif) |
+| ![](https://i.imgur.com/C9NkfR4.png) | ![](https://i.imgur.com/WgZQzy2.gif) |
