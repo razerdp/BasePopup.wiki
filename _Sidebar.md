@@ -16,5 +16,6 @@
       * [显示](https://github.com/razerdp/BasePopup/wiki/%E5%8A%A8%E7%94%BB%E7%AF%87#%E6%98%BE%E7%A4%BA%E5%8A%A8%E7%94%BB)
       * [消失](https://github.com/razerdp/BasePopup/wiki/%E5%8A%A8%E7%94%BB%E7%AF%87#%E6%B6%88%E5%A4%B1%E5%8A%A8%E7%94%BB)
     * [位置篇](https://github.com/razerdp/BasePopup/wiki/%E4%BD%8D%E7%BD%AE%E7%AF%87)
+ * [Api](https://github.com/razerdp/BasePopup/wiki/API)
 
 
