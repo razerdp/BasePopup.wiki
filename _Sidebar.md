@@ -9,8 +9,8 @@
 
 ### [使用方法](https://github.com/razerdp/BasePopup/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
 
-  * [基本使用]()
-  * [进阶使用]()
+  * [基本使用](https://github.com/razerdp/BasePopup/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8)
+  * [进阶使用](https://github.com/razerdp/BasePopup/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#%E8%BF%9B%E9%98%B6%E4%BD%BF%E7%94%A8)
   
   
 ### [Api](https://github.com/razerdp/BasePopup/wiki/API)
