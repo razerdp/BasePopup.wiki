@@ -27,5 +27,8 @@
  * [setOnBeforeShowCallback](https://github.com/razerdp/BasePopup/wiki/API#setonbeforeshowcallbackonbeforeshowcallback)
  * [setOffsetX](https://github.com/razerdp/BasePopup/wiki/API#setoffsetxintsetoffsetyint)
  * [setOffsetY](https://github.com/razerdp/BasePopup/wiki/API#setoffsetxintsetoffsetyint)
+ 
+ 
+### [Q&A](https://github.com/razerdp/BasePopup/wiki/Q&A)
 
 
