@@ -1,7 +1,5 @@
 ### [首页](./)
-
-* [关于BasePopup](https://github.com/razerdp/BasePopup/wiki)
-  * [简介](https://github.com/razerdp/BasePopup/wiki#%E7%AE%80%E4%BB%8B)
+  * [简介](./#简介)
   * [版本改动](https://github.com/razerdp/BasePopup/wiki#%E7%89%88%E6%9C%AC%E6%94%B9%E5%8A%A8)
   * [Download](https://github.com/razerdp/BasePopup/wiki#download----)
   * [库代码原理解析](https://github.com/razerdp/BasePopup/wiki#%E5%BA%93%E4%BB%A3%E7%A0%81%E8%A7%A3%E6%9E%90)
