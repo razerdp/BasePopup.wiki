@@ -1,4 +1,4 @@
-## 首页
+### [首页](./wiki)
 
 * [关于BasePopup](https://github.com/razerdp/BasePopup/wiki)
   * [简介](https://github.com/razerdp/BasePopup/wiki#%E7%AE%80%E4%BB%8B)
