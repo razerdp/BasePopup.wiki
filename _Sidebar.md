@@ -1,6 +1,6 @@
 ### [首页](./)
-
-  * [简介](./#简介)
+* 
+  * [简介](https://github.com/razerdp/BasePopup/wiki#简介)
   * [Wiki导航](./#Wiki导航)
   * [Download](./#Download)
   * [问题Q&A](./#问题Q&A)
