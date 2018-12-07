@@ -1,6 +1,7 @@
-## 感谢您的支持，这里是语言组织不是很好的萌萌哒的程序员独立写的一个Wiki....
+<p align="center"><img src="https://github.com/razerdp/BasePopup/blob/master/img/logo.png" alt="Logo图片似乎加载不出来" height="360"/></p>
+<h3 align="center">BasePopup - Android下打造通用便捷的PopupWindow</h3>
 
-## 简介
+### 简介
 
 **BasePopup**库实质上是一个抽象类，内封**PopupWindow**和各种帮助方法。
 
@@ -8,40 +9,35 @@
 
 **BasePopup**选择以抽象类来进行扩展，而没有使用适配器等设计模式，目的是为了让开发者能够得到最大化的控制权，而不是被限制在某个范围内，因此最终决定把库写成一个抽象类，在某种程度上来说，也可以看作为这只是一个工具类。
 
-## 版本改动
+### Wiki导航
 
- - 在v1.3.0前：
+ - 如果您是首次接触BasePopup，请查看首页[README](https://github.com/razerdp/BasePopup)进行初步了解，并阅读工程提供的Demo以加深印象。
+ - 如果您以前试用过BasePopup，请务必阅读[重要版本变更](https://github.com/razerdp/BasePopup/wiki/%E9%87%8D%E8%A6%81%E7%89%88%E6%9C%AC%E5%8F%98%E6%9B%B4)来了解一些破坏性的功能更新，如果符合里面的版本变更，这意味着您必须修正一些方法以免阻塞工程的正常Build。
+ - 查阅更多的使用方法，请查看页面[API](https://github.com/razerdp/BasePopup/wiki/API)
 
-如果您是从低于v1.3.0版本升级过来的，则需要对照下面的文档表格进行对应方法名字的修正，从v1.3.0版本开始，对于一些误导性的问题和方法名字进行了改动，这将会导致该版本前的方法需要重新复写
+### Download 
 
-> v1.3.0  具体改动如下：
-
-> | 原方法名 | 现方法名 | 备注 |
-> | -------- | :-----------: | :---------: |
-> | getPopupView() | onCreatePopupView() | 本方法改名为的是减少误导性 |
-> | getAnimaView() | initAnimaView() | 理由同上 |
-> | mContext | getContext() | context将会改为private，需要使用方法获取 |
-> | mPopupView | getPopupWindowView() | mPopupView将会改为private，需要用方法获取 |
-> | getShowAnimation()/getExitAnimation() |**【protect】** initShowAnimation()/initExitAnimation() | getShowAnimation()/getExitAnimation()将会改为获取进行过初始化的animation |
-> | getShowAnimator()/getExitAnimator() |**【protect】** initShowAnimator()/initExitAnimator() | getShowAnimator()/getExitAnimator()将会改为获取进行过初始化的animator |
+| **Release** | **Candy** |
+| ---- | ---- |
+| [![Download](https://api.bintray.com/packages/razerdp/maven/BasePopup/images/download.svg) ](https://bintray.com/razerdp/maven/BasePopup/_latestVersion) | [![Download](https://api.bintray.com/packages/razerdp/maven/BasePopup_Candy/images/download.svg) ](https://bintray.com/razerdp/maven/BasePopup_Candy/_latestVersion) |
 
 
- - v1.3.0~v1.8.0： 在此之间的所有引用，版本号之前都需要添加"v"
-    + 比如 `compile 'com.github.razerdp:BasePopup:v1.8.0'`
+添加依赖到Gradle（请把<b>{$latestVersion}</b>替换成上面的Jcenter标签所示版本）
 
- - v1.8.0之后：收到大家的反馈，版本号将会去掉v，只包括数字版本号
-    + 比如 `compile 'com.github.razerdp:BasePopup:1.8.3'`
-
- - 1.8.6.1之后，将不再使用Jitpack，转化为Jcenter
-
-## Download  [ ![Download](https://api.bintray.com/packages/razerdp/maven/BasePopup/images/download.svg) ](https://bintray.com/razerdp/maven/BasePopup/_latestVersion)
-
-添加依赖（请把{latestVersion}替换成上面的jitpack标签所示版本）
 ```xml
 	dependencies {
-	        compile 'com.github.razerdp:BasePopup:{latestVersion}'
+	        implementation 'com.github.razerdp:BasePopup:{$latestVersion}'
+	        
+	        //candy版本
+	        //implementation 'com.github.razerdp:BasePopup_Candy:{$latestVersion}'
 	}
 ```
 
-## 库代码解析：
-http://www.jianshu.com/p/069f57e14a9c
+#### 问题Q&A
+
+ - 除了查看issue以外，一些常见的QA或是BasePopup设计导致的一些疑惑会收集在Wiki中，具体请查看[Q&A](https://github.com/razerdp/BasePopup/wiki/Q&A)
+
+
+#### 感谢
+
+ - 感谢您对我的支持，您的issue或是建议，是我持续更新的动力，愿我们可以共同进步-V-
