@@ -14,6 +14,7 @@
  - 如果您是首次接触BasePopup，请查看首页[README](https://github.com/razerdp/BasePopup)进行初步了解，并阅读工程提供的Demo以加深印象。
  - 如果您以前试用过BasePopup，请务必阅读[重要版本变更](https://github.com/razerdp/BasePopup/wiki/%E9%87%8D%E8%A6%81%E7%89%88%E6%9C%AC%E5%8F%98%E6%9B%B4)来了解一些破坏性的功能更新，如果符合里面的版本变更，这意味着您必须修正一些方法以免阻塞工程的正常Build。
  - 查阅更多的使用方法，请查看页面[API](https://github.com/razerdp/BasePopup/wiki/API)
+ - 提交issue前请确保您的问题在wiki里查询过，并确认没有相同的问题后，依照issue模板进行提交，如果没有按照issue模板提交，该issue优先级降低，因为双方交流会耗时不少，效率相比按照issue模板提交的情况下低不少。
 
 ### Download 
 
