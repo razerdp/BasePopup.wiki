@@ -50,6 +50,18 @@
 
 弹出BasePopup，无参传入，此时不与anchorView关联。
 
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/showpopup/showPopupWindow.gif"  height="360"/>
+
+<br>
+
+#### showPopupWindow(View anchorView)
+
+弹出BasePopup，无参传入，此时跟传入的anchorView关联，默认弹出在anchorView下方，并尝试左侧对齐。
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/showpopup/showPopupWindow(v).gif"  height="360"/>
+
+<br>
+
 #### setPopupGravity(int popupGravity)
 
 指定BasePopup的Gravity。
