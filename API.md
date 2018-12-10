@@ -13,9 +13,14 @@
 | / | [**setDismissAnimator**](#setDismissAnimator)(Animator dismissAnimator)<br><br>设置退出BasePopup时的属性动画，该方法会覆盖[**onCreateDismissAnimator**](#onCreateDismissAnimator)返回的动画。<li><b>如果时存在dismissAnimation和dismissAnimator，BasePopup会抛弃dismissAnimator，执行dismissAnimation。</b></li> |
 | / | [**setBlurBackgroundEnable**]((#setBlurBackgroundEnable(boolean blurBackgroundEnable))(boolean blurBackgroundEnable)<br><br>设置是否允许BasePopup弹出时模糊背景。 |
 | / | [**setBlurBackgroundEnable**]((#setBlurBackgroundEnable(boolean blurBackgroundEnable, OnBlurOptionInitListener optionInitListener))(boolean blurBackgroundEnable, OnBlurOptionInitListener optionInitListener)<br><br>设置是否允许BasePopup弹出时模糊背景，同时带有[**OnBlurOptionInitListener**](#OnBlurOptionInitListener) |
+| / | [**setBackgroundColor**]((#setBackgroundColor)(int color)<br><br>设置BasePopup背景颜色。 |
 | / | [**setBackground**]((#setBackground(int drawableIds))(int drawableIds)<br><br>设置BasePopup背景Drawable，传入resourceId。 |
 | / | [**setBackground**]((#setBackground(Drawable background))(Drawable background)<br><br>设置BasePopup背景Drawable。 |
 | / | [**setAdjustInputMethod**](#setAdjustInputMethod(boolean needAdjust))(boolean needAdjust)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
 | / | [**setAdjustInputMethod**]((#setAdjustInputMethod(boolean needAdjust, int flag))(boolean needAdjust, int flag)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整，同时传入softInputMode。 |
 | / | [**setAdjustInputMethod**]((#setAdjustInputMethod(boolean needAdjust))(boolean needAdjust)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
-| / | [**setAlignBackground**](#setAlignBackground)(boolean isAlignBackground)<br><br>设置PopupWindow的背景是否对齐到ContentView所处位置，默认情况下背景铺满整个屏幕。<li>**该方法仅对背景颜色层有效，对模糊层无效。**</li> |
+| / | [**setAlignBackground**](#setAlignBackground)(boolean isAlignBackground)<br><br>设置BasePopup的背景是否对齐到ContentView所处位置，默认情况下背景铺满整个屏幕。<li>**该方法仅对背景颜色层有效，对模糊层无效。**</li> |
+| / | [**setAllowDismissWhenTouchOutside**](#setAllowDismissWhenTouchOutside)(boolean dismissWhenTouchOutside)<br><br>设置是否允许点击BasePopup**外部**时触发dismiss。<br>**【注】：此处外部指contentView外。** |
+| / | [**setAllowInterceptTouchEvent**](#setAllowInterceptTouchEvent)setAllowInterceptTouchEvent(boolean touchable)<br><br>设置是否允许BasePopup拦截事件，默认拦截。<br>**【注】：如果不拦截事件，则背景层将会被去除（如果存在背景层又可以点击外部，这在交互和逻辑上是冲突的），去除背景层自2.1.0版本开始生效。** |
+| / | [**setBackPressEnable**](#setBackPressEnable)(boolean backPressEnable)<br><br>设置BasePopup是否允许返回键dismiss，默认允许。 |
+| / | [**setAutoLocatePopup**](#setAutoLocatePopup)(boolean isAutoLocatePopup)<br><br>设置是否允许自动适配BasePopup位置。<br>当传值为true时，BasePopup的适配逻辑如下：**如果当前屏幕不足以完整显示您的BasePopup，则BasePopup会自行移位到其镜像位置。**<li>例如：某个BasePopup显示在某个View的下方，而屏幕下方位置不足以完整的显示BasePopup，则BasePopup会显示在View的上方。</li> |
