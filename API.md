@@ -1,8 +1,6 @@
 ### Api
 
-#### 域
-
-#### 方法（方法不排序进行，写到哪算到哪^_^）：
+#### 公共方法（方法不排序进行，写到哪算到哪^_^）：
 
 | **返回值<br>（缺省则返回BasePopupWindow）** | **方法** |
 | :- | :- |
@@ -38,3 +36,4 @@
 | / | [**setOnDismissListener**](#setOnDismissListener)([**OnDismissListener**](#OnDismissListener) onDismissListener)<br><br>设置dismiss监听。 |
 | / | [**setOnBeforeShowCallback**](#setOnBeforeShowCallback)([**OnBeforeShowCallback**](#OnBeforeShowCallback) mOnBeforeShowCallback)<br><br>设置BasePopup弹出前的回调。 |
 
+#### 其他
