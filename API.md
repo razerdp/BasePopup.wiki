@@ -17,6 +17,8 @@
 | / | [**setBackgroundColor**]((#setBackgroundColor)(int color)<br><br>设置BasePopup背景颜色。 |
 | / | [**setBackground**]((#setBackground(int drawableIds))(int drawableIds)<br><br>设置BasePopup背景Drawable，传入resourceId。 |
 | / | [**setBackground**]((#setBackground(Drawable background))(Drawable background)<br><br>设置BasePopup背景Drawable。 |
+| / | [**setAutoShowInputMethod**](#setAutoShowInputMethod)(EditText editText, boolean autoShow)<br><br>设置BasePopup在弹出时是否自动打开输入法。（当存在EditText） |
+| / | [**setSoftInputMode**](#setSoftInputMode)(int softInputMode)<br><br>设置输入法适配flag。 |
 | / | [**setAdjustInputMethod**](#setAdjustInputMethod(boolean needAdjust))(boolean needAdjust)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
 | / | [**setAdjustInputMethod**]((#setAdjustInputMethod(boolean needAdjust, int flag))(boolean needAdjust, int flag)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整，同时传入softInputMode。 |
 | / | [**setAdjustInputMethod**]((#setAdjustInputMethod(boolean needAdjust))(boolean needAdjust)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
@@ -30,4 +32,9 @@
 | / | [**setEventInterceptor**](#setEventInterceptor)([PopupWindowEventInterceptor](#PopupWindowEventInterceptor)<P> eventInterceptor)<br><br>添加BasePopup事件拦截器，该方法允许传入一个[PopupWindowEventInterceptor](#PopupWindowEventInterceptor)对BasePopup的内部事件进行拦截，提供用户自定义执行的操作，如计算偏移、提前测量、控制show方法等。  |
 | / | [**setOffsetX**](#setOffsetX)(int offsetX)<br><br>设置BasePopup的x方向上的偏移量。 |
 | / | [**setOffsetY**](#setOffsetY)(int offsetY)<br><br>设置BasePopup的y方向上的偏移量。 |
+| / | [**setPopupAnimationStyle**](#setPopupAnimationStyle)(int animationStyleRes)<br><br>设置PopupWindow的动画style，跟普通PopupWindow使用方法一致。<br>**不推荐使用这个方法，转由库的动画方法实现** |
+| / | [**setPopupFadeEnable**](#setPopupFadeEnable)(boolean isPopupFadeAnimate)<br><br>设置BasePopup是否淡入淡出。 |
+| / | [**setPopupWindowFullScreen**](#setPopupWindowFullScreen)(boolean isFullScreen)<br><br>设置BasePopup是否全屏显示（覆盖状态栏），默认为true。 |
+| / | [**setOnDismissListener**](#setOnDismissListener)([**OnDismissListener**](#OnDismissListener) onDismissListener)<br><br>设置dismiss监听。 |
+| / | [**setOnBeforeShowCallback**](#setOnBeforeShowCallback)([**OnBeforeShowCallback**](#OnBeforeShowCallback) mOnBeforeShowCallback)<br><br>设置BasePopup弹出前的回调。 |
 
