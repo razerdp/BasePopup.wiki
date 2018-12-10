@@ -13,6 +13,7 @@
 | / | [**setDismissAnimator**](#setDismissAnimator)(Animator dismissAnimator)<br><br>设置退出BasePopup时的属性动画，该方法会覆盖[**onCreateDismissAnimator**](#onCreateDismissAnimator)返回的动画。<li><b>如果时存在dismissAnimation和dismissAnimator，BasePopup会抛弃dismissAnimator，执行dismissAnimation。</b></li> |
 | / | [**setBlurBackgroundEnable**]((#setBlurBackgroundEnable(boolean blurBackgroundEnable))(boolean blurBackgroundEnable)<br><br>设置是否允许BasePopup弹出时模糊背景。 |
 | / | [**setBlurBackgroundEnable**]((#setBlurBackgroundEnable(boolean blurBackgroundEnable, OnBlurOptionInitListener optionInitListener))(boolean blurBackgroundEnable, OnBlurOptionInitListener optionInitListener)<br><br>设置是否允许BasePopup弹出时模糊背景，同时带有[**OnBlurOptionInitListener**](#OnBlurOptionInitListener) |
+| / | [**setBlurOption**](#setBlurOption)([**PopupBlurOption**](#PopupBlurOption) option)<br><br>设置BasePopup的模糊配置，模糊配置请参考[**PopupBlurOption**](#PopupBlurOption) |
 | / | [**setBackgroundColor**]((#setBackgroundColor)(int color)<br><br>设置BasePopup背景颜色。 |
 | / | [**setBackground**]((#setBackground(int drawableIds))(int drawableIds)<br><br>设置BasePopup背景Drawable，传入resourceId。 |
 | / | [**setBackground**]((#setBackground(Drawable background))(Drawable background)<br><br>设置BasePopup背景Drawable。 |
@@ -24,3 +25,9 @@
 | / | [**setAllowInterceptTouchEvent**](#setAllowInterceptTouchEvent)setAllowInterceptTouchEvent(boolean touchable)<br><br>设置是否允许BasePopup拦截事件，默认拦截。<br>**【注】：如果不拦截事件，则背景层将会被去除（如果存在背景层又可以点击外部，这在交互和逻辑上是冲突的），去除背景层自2.1.0版本开始生效。** |
 | / | [**setBackPressEnable**](#setBackPressEnable)(boolean backPressEnable)<br><br>设置BasePopup是否允许返回键dismiss，默认允许。 |
 | / | [**setAutoLocatePopup**](#setAutoLocatePopup)(boolean isAutoLocatePopup)<br><br>设置是否允许自动适配BasePopup位置。<br>当传值为true时，BasePopup的适配逻辑如下：**如果当前屏幕不足以完整显示您的BasePopup，则BasePopup会自行移位到其镜像位置。**<li>例如：某个BasePopup显示在某个View的下方，而屏幕下方位置不足以完整的显示BasePopup，则BasePopup会显示在View的上方。</li> |
+| / | [**setClipChildren**](#setClipChildren)(boolean clipChildren)<br><br>设置BasePopup是否裁剪contentView，默认为true，该方法常与动画配置有关。<li>传入true，contentView则会被裁剪至其绘制边界内，动画如放大动画会受到影响而无法突破其绘制范围。</li><li>传入false，contentView允许突破绘制范围。</li> |
+| / | [**setClipToScreen**](#setClipToScreen)(boolean clipToScreen)<br><br>设置BasePopup是否禁止布局到屏幕外，默认为true。<br><li>如果传入false，当contentView宽高大于屏幕宽高，在允许范围内会自动进行位移以满足限制条件，这可能会导致[**setAutoLocatePopup**](#setAutoLocatePopup)失效</li> |
+| / | [**setEventInterceptor**](#setEventInterceptor)([PopupWindowEventInterceptor](#PopupWindowEventInterceptor)<P> eventInterceptor)<br><br>添加BasePopup事件拦截器，该方法允许传入一个[PopupWindowEventInterceptor](#PopupWindowEventInterceptor)对BasePopup的内部事件进行拦截，提供用户自定义执行的操作，如计算偏移、提前测量、控制show方法等。  |
+| / | [**setOffsetX**](#setOffsetX)(int offsetX)<br><br>设置BasePopup的x方向上的偏移量。 |
+| / | [**setOffsetY**](#setOffsetY)(int offsetY)<br><br>设置BasePopup的y方向上的偏移量。 |
+
