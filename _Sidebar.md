@@ -21,8 +21,8 @@
 
  * [**showPopupWindow**](https://github.com/razerdp/BasePopup/wiki/API#showpopupwindow)
  * [**setPopupGravity**](https://github.com/razerdp/BasePopup/wiki/API#setpopupgravityint-popupgravity)
- * setShowAnimation
- * setShowAnimator
+ * [**setShowAnimation**](https://github.com/razerdp/BasePopup/wiki/API#setshowanimationanimation-showanimation)
+ * [**setShowAnimator**](https://github.com/razerdp/BasePopup/wiki/API#setshowanimatoranimator-showanimator)
  * setDismissAnimation
  * setDismissAnimator
  * setBlurBackgroundEnable
