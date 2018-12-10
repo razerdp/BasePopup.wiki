@@ -4,9 +4,9 @@
 
 | **返回值<br>（缺省则返回BasePopupWindow）** | **方法** |
 | :- | :- |
-| / | [**showPopupWindow**](#showPopupWindow)()<br><br>弹出BasePopup，无参传入，此时不与anchorView联系。 |
-| / | [**showPopupWindow**](#showPopupWindow)((View anchorView))<br><br>弹出BasePopup，无参传入，此时跟传入的anchorView联系，默认弹出在anchorView下方，并尝试左侧对齐。 |
-|  / | [**setPopupGravity**](#setPopupGravity)(int popupGravity)<br><br>指定BasePopup的Gravity。<br> <ul><li>不跟anchorView联系的情况下，gravity意味着在整个decorView中的方位</li><li>如果跟anchorView联系，gravity意味着以anchorView为中心的方位</li></ul> |
+| / | [**showPopupWindow**](#showPopupWindow)()<br><br>弹出BasePopup，无参传入，此时不与anchorView关联。 |
+| / | [**showPopupWindow**](#showPopupWindow)((View anchorView))<br><br>弹出BasePopup，无参传入，此时跟传入的anchorView关联，默认弹出在anchorView下方，并尝试左侧对齐。 |
+|  / | [**setPopupGravity**](#setPopupGravity)(int popupGravity)<br><br>指定BasePopup的Gravity。 |
 |  / | [**setShowAnimation**](#setShowAnimation)(Animation showAnimation)<br><br>设置弹出BasePopup时的动画，该方法会覆盖[**onCreateShowAnimation**](#onCreateShowAnimation)返回的动画。 |
 | / | [**setShowAnimator**](#setShowAnimator)(Animator showAnimator)<br><br>设置弹出BasePopup时的属性动画，该方法会覆盖[**onCreateShowAnimator**](#onCreateShowAnimator)返回的动画。<li><b>如果时存在showAnimation和showAnimator，BasePopup会抛弃showAnimator，执行showAnimation。</b></li> |
 | / | [**setDismissAnimation**](#setDismissAnimation)(Animation dismissAnimation)<br><br>设置退出BasePopup时的动画，该方法会覆盖[**onCreateDismissAnimation**](#onCreateDismissAnimation)返回的动画 |
@@ -39,3 +39,30 @@
 | / | [**setOnBeforeShowCallback**](#setOnBeforeShowCallback)([**OnBeforeShowCallback**](#OnBeforeShowCallback) mOnBeforeShowCallback)<br><br>设置BasePopup弹出前的回调。 |
 
 #### 其他
+
+
+
+
+
+
+
+
+
+#### setPopupGravity(int popupGravity)
+
+指定BasePopup的Gravity。
+ - 不跟anchorView关联的情况下，gravity意味着在整个decorView中的方位
+ - 如果跟anchorView关联，gravity意味着以anchorView为中心的方位
+ 
+ >调用showPopupWindow()，此时BasePopup与anchorView无关联，则Gravity意味着BasePopup在整个decorView中的位置，类似于FrameLayout布局传入的Gravity。
+
+ >调用showPopupWindow(View anchorView)，此时BasePopup与anchorView关联，则Gravity意味着BasePopup处于anchorView的位置，默认处于anchorView的正下方（左对齐）。
+ 
+ **例子**
+ 
+ 当Gravity为`Gravity.TOP | Gravity.CENTER_HORIZONTAL`时，调用两种方法的差异。
+ 
+ | **showPopupWindow()** | **showPopupWindow(View anchorView)** |
+ | :---: | :---: |
+ | <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/gravity/showPopupWindow.gif"  height="360"/> | <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/gravity/showPopupWindow(v).gif"  height="360"/> |
+ | BasePopup显示在屏幕（DecorView）的上方并居中 | BasePopup显示在anchorView上方，并与anchorView居中对齐 |
