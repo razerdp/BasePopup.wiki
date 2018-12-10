@@ -18,3 +18,4 @@
 | / | [**setAdjustInputMethod**](#setAdjustInputMethod(boolean needAdjust))(boolean needAdjust)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
 | / | [**setAdjustInputMethod**]((#setAdjustInputMethod(boolean needAdjust, int flag))(boolean needAdjust, int flag)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整，同时传入softInputMode。 |
 | / | [**setAdjustInputMethod**]((#setAdjustInputMethod(boolean needAdjust))(boolean needAdjust)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
+| / | [**setAlignBackground**](#setAlignBackground)(boolean isAlignBackground)<br><br>设置PopupWindow的背景是否对齐到ContentView所处位置，默认情况下背景铺满整个屏幕。<li>**该方法仅对背景颜色层有效，对模糊层无效。**</li> |
