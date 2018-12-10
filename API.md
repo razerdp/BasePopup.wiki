@@ -46,7 +46,9 @@
 
 
 
+#### showPopupWindow()
 
+弹出BasePopup，无参传入，此时不与anchorView关联。
 
 #### setPopupGravity(int popupGravity)
 
