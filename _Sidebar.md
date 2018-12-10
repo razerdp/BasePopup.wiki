@@ -11,24 +11,44 @@
 
   * [基本使用](https://github.com/razerdp/BasePopup/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8)
   * [进阶使用](https://github.com/razerdp/BasePopup/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#%E8%BF%9B%E9%98%B6%E4%BD%BF%E7%94%A8)
-  
+
+ 
+### [Q&A](https://github.com/razerdp/BasePopup/wiki/Q&A)
   
 ### [Api](https://github.com/razerdp/BasePopup/wiki/API)
 
- * [setPopupFadeEnable](https://github.com/razerdp/BasePopup/wiki/API#setpopupfadeenableboolean)
- * [setAutoShowInputMethod](https://github.com/razerdp/BasePopup/wiki/API#setautoshowinputmethodedittext-boolean)
- * [setAdjustInputMethod](https://github.com/razerdp/BasePopup/wiki/API#setadjustinputmethodboolean)
- * [setBackPressEnable](https://github.com/razerdp/BasePopup/wiki/API#setbackpressenableboolean)
- * [setPopupWindowFullScreen](https://github.com/razerdp/BasePopup/wiki/API#setpopupwindowfullscreenboolean)
- * [setPopupBackgroundColor](https://github.com/razerdp/BasePopup/wiki/API#setpopupbackgroundcolorint)
- * [setBlurBackgroundEnable](https://github.com/razerdp/BasePopup/wiki/API#setblurbackgroundenableboolean)
- * [setBlurBackgroundEnable](https://github.com/razerdp/BasePopup/wiki/API#setblurbackgroundenableboolean-onbluroptioninitlistener-and-setbluroptionpopupbluroption)
- * [setBlurOption](https://github.com/razerdp/BasePopup/wiki/API#setblurbackgroundenableboolean-onbluroptioninitlistener-and-setbluroptionpopupbluroption)
- * [setOnBeforeShowCallback](https://github.com/razerdp/BasePopup/wiki/API#setonbeforeshowcallbackonbeforeshowcallback)
- * [setOffsetX](https://github.com/razerdp/BasePopup/wiki/API#setoffsetxintsetoffsetyint)
- * [setOffsetY](https://github.com/razerdp/BasePopup/wiki/API#setoffsetxintsetoffsetyint)
+#### [公共方法](https://github.com/razerdp/BasePopup/wiki/API#%E5%85%AC%E5%85%B1%E6%96%B9%E6%B3%95%E6%96%B9%E6%B3%95%E4%B8%8D%E6%8E%92%E5%BA%8F%E8%BF%9B%E8%A1%8C%E5%86%99%E5%88%B0%E5%93%AA%E7%AE%97%E5%88%B0%E5%93%AA_)
+
+ * setPopupGravity
+ * setShowAnimation
+ * setShowAnimator
+ * setDismissAnimation
+ * setDismissAnimator
+ * setBlurBackgroundEnable
+ * setBlurOption
+ * setBackgroundColor
+ * setBackground
+ * setAutoShowInputMethod
+ * setSoftInputMode
+ * setAdjustInputMethod
+ * setAlignBackground
+ * setAllowDismissWhenTouchOutside
+ * setAllowInterceptTouchEvent
+ * setBackPressEnable
+ * setAutoLocatePopup
+ * setClipChildren
+ * setClipToScreen
+ * setEventInterceptor
+ * setOffsetX
+ * setOffsetY
+ * setPopupAnimationStyle
+ * setPopupFadeEnable
+ * setPopupWindowFullScreen
+ * setOnDismissListener
+ * setOnBeforeShowCallback
+
+#### [其他](https://github.com/razerdp/BasePopup/wiki/API#%E5%85%AC%E5%85%B1%E6%96%B9%E6%B3%95%E6%96%B9%E6%B3%95%E4%B8%8D%E6%8E%92%E5%BA%8F%E8%BF%9B%E8%A1%8C%E5%86%99%E5%88%B0%E5%93%AA%E7%AE%97%E5%88%B0%E5%93%AA_)
  
- 
-### [Q&A](https://github.com/razerdp/BasePopup/wiki/Q&A)
+
 
 
