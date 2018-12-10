@@ -11,10 +11,10 @@
 | / | [**setShowAnimator**](#setShowAnimator)(Animator showAnimator)<br><br>设置弹出BasePopup时的属性动画，该方法会覆盖[**onCreateShowAnimator**](#onCreateShowAnimator)返回的动画。<li><b>如果时存在showAnimation和showAnimator，BasePopup会抛弃showAnimator，执行showAnimation。</b></li> |
 | / | [**setDismissAnimation**](#setDismissAnimation)(Animation dismissAnimation)<br><br>设置退出BasePopup时的动画，该方法会覆盖[**onCreateDismissAnimation**](#onCreateDismissAnimation)返回的动画 |
 | / | [**setDismissAnimator**](#setDismissAnimator)(Animator dismissAnimator)<br><br>设置退出BasePopup时的属性动画，该方法会覆盖[**onCreateDismissAnimator**](#onCreateDismissAnimator)返回的动画。<li><b>如果时存在dismissAnimation和dismissAnimator，BasePopup会抛弃dismissAnimator，执行dismissAnimation。</b></li> |
-| / | [**setBlurBackgroundEnable**](#setBlurBackgroundEnable(boolean blurBackgroundEnable))(boolean blurBackgroundEnable)<br><br>设置是否允许BasePopup弹出时模糊背景。 |
-| / | [**setBlurBackgroundEnable**](#setBlurBackgroundEnable(boolean blurBackgroundEnable, OnBlurOptionInitListener optionInitListener))(boolean blurBackgroundEnable, OnBlurOptionInitListener optionInitListener)<br><br>设置是否允许BasePopup弹出时模糊背景，同时带有[**OnBlurOptionInitListener**](#OnBlurOptionInitListener) |
-| / | [**setBackground**](#setBackground(int drawableIds))(int drawableIds)<br><br>设置BasePopup背景Drawable，传入resourceId。 |
-| / | [**setBackground**](#setBackground(Drawable background))(Drawable background)<br><br>设置BasePopup背景Drawable。 |
+| / | [**setBlurBackgroundEnable**]((#setBlurBackgroundEnable(boolean blurBackgroundEnable))(boolean blurBackgroundEnable)<br><br>设置是否允许BasePopup弹出时模糊背景。 |
+| / | [**setBlurBackgroundEnable**]((#setBlurBackgroundEnable(boolean blurBackgroundEnable, OnBlurOptionInitListener optionInitListener))(boolean blurBackgroundEnable, OnBlurOptionInitListener optionInitListener)<br><br>设置是否允许BasePopup弹出时模糊背景，同时带有[**OnBlurOptionInitListener**](#OnBlurOptionInitListener) |
+| / | [**setBackground**]((#setBackground(int drawableIds))(int drawableIds)<br><br>设置BasePopup背景Drawable，传入resourceId。 |
+| / | [**setBackground**]((#setBackground(Drawable background))(Drawable background)<br><br>设置BasePopup背景Drawable。 |
 | / | [**setAdjustInputMethod**](#setAdjustInputMethod(boolean needAdjust))(boolean needAdjust)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
-| / | [**setAdjustInputMethod**](#setAdjustInputMethod(boolean needAdjust, int flag))(boolean needAdjust, int flag)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整，同时传入softInputMode。 |
-| / | [**setAdjustInputMethod**](#setAdjustInputMethod(boolean needAdjust))(boolean needAdjust)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
+| / | [**setAdjustInputMethod**]((#setAdjustInputMethod(boolean needAdjust, int flag))(boolean needAdjust, int flag)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整，同时传入softInputMode。 |
+| / | [**setAdjustInputMethod**]((#setAdjustInputMethod(boolean needAdjust))(boolean needAdjust)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
