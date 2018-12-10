@@ -7,8 +7,8 @@
 | / | [**showPopupWindow**](#showPopupWindow)()<br><br>弹出BasePopup，无参传入，此时不与anchorView关联。 |
 | / | [**showPopupWindow**](#showpopupwindowview-anchorview)(View anchorView)<br><br>弹出BasePopup，无参传入，此时跟传入的anchorView关联，默认弹出在anchorView下方，并尝试左侧对齐。 |
 |  / | [**setPopupGravity**](#setpopupgravityint-popupgravity)(int popupGravity)<br><br>指定BasePopup的Gravity。 |
-|  / | [**setShowAnimation**](#setShowAnimation)(Animation showAnimation)<br><br>设置弹出BasePopup时的动画，该方法会覆盖[**onCreateShowAnimation**](#onCreateShowAnimation)返回的动画。 |
-| / | [**setShowAnimator**](#setShowAnimator)(Animator showAnimator)<br><br>设置弹出BasePopup时的属性动画，该方法会覆盖[**onCreateShowAnimator**](#onCreateShowAnimator)返回的动画。<li><b>如果时存在showAnimation和showAnimator，BasePopup会抛弃showAnimator，执行showAnimation。</b></li> |
+|  / | [**setShowAnimation**](#setshowanimationanimation-showanimation)(Animation showAnimation)<br><br>设置弹出BasePopup时的动画，该方法会覆盖[**onCreateShowAnimation**](#onCreateShowAnimation)返回的动画。 |
+| / | [**setShowAnimator**](#setshowanimatoranimator-showanimator)(Animator showAnimator)<br><br>设置弹出BasePopup时的属性动画，该方法会覆盖[**onCreateShowAnimator**](#onCreateShowAnimator)返回的动画。<li><b>如果时存在showAnimation和showAnimator，BasePopup会抛弃showAnimator，执行showAnimation。</b></li> |
 | / | [**setDismissAnimation**](#setDismissAnimation)(Animation dismissAnimation)<br><br>设置退出BasePopup时的动画，该方法会覆盖[**onCreateDismissAnimation**](#onCreateDismissAnimation)返回的动画 |
 | / | [**setDismissAnimator**](#setDismissAnimator)(Animator dismissAnimator)<br><br>设置退出BasePopup时的属性动画，该方法会覆盖[**onCreateDismissAnimator**](#onCreateDismissAnimator)返回的动画。<li><b>如果时存在dismissAnimation和dismissAnimator，BasePopup会抛弃dismissAnimator，执行dismissAnimation。</b></li> |
 | / | [**setBlurBackgroundEnable**]((#setBlurBackgroundEnable(boolean blurBackgroundEnable))(boolean blurBackgroundEnable)<br><br>设置是否允许BasePopup弹出时模糊背景。 |
@@ -101,4 +101,4 @@
 
 **Demo：**
 
-**See also** [**setShowAnimation**](#setShowAnimation(Animation showAnimation))
+**See also** [**setShowAnimation**](#setshowanimationanimation-showanimation)
