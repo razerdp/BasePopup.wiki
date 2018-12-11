@@ -13,7 +13,7 @@
 | / | [**setDismissAnimator**](#setdismissanimatoranimator-dismissanimator)(Animator dismissAnimator)<br><br>设置退出BasePopup时的属性动画，该方法会覆盖[**onCreateDismissAnimator**](#onCreateDismissAnimator)返回的动画。<li><b>如果时存在dismissAnimation和dismissAnimator，BasePopup会抛弃dismissAnimator，执行dismissAnimation。</b></li> |
 | / | [**setBlurBackgroundEnable**](#setBlurBackgroundEnableboolean-blurBackgroundEnable)(boolean blurBackgroundEnable)<br><br>设置是否允许BasePopup弹出时模糊背景。 |
 | / | [**setBlurBackgroundEnable**](#setblurbackgroundenableboolean-blurbackgroundenable-onbluroptioninitlistener-optioninitlistener)(boolean blurBackgroundEnable, OnBlurOptionInitListener optionInitListener)<br><br>设置是否允许BasePopup弹出时模糊背景，同时带有[**OnBlurOptionInitListener**](#OnBlurOptionInitListener) |
-| / | [**setBlurOption**](#setBlurOption)([**PopupBlurOption**](#PopupBlurOption) option)<br><br>设置BasePopup的模糊配置，模糊配置请参考[**PopupBlurOption**](#PopupBlurOption) |
+| / | [**setBlurOption**](#setbluroptionpopupbluroption-option)([**PopupBlurOption**](#PopupBlurOption) option)<br><br>设置BasePopup的模糊配置，模糊配置请参考[**PopupBlurOption**](#PopupBlurOption) |
 | / | [**setBackgroundColor**]((#setBackgroundColor)(int color)<br><br>设置BasePopup背景颜色。 |
 | / | [**setBackground**]((#setBackground(int drawableIds))(int drawableIds)<br><br>设置BasePopup背景Drawable，传入resourceId。 |
 | / | [**setBackground**]((#setBackground(Drawable background))(Drawable background)<br><br>设置BasePopup背景Drawable。 |
