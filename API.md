@@ -130,3 +130,29 @@
 **Demo：**
 
 **See also** [**setDismissAnimation**](#setDismissAnimationanimation-dismissAnimation)
+
+<br>
+
+### setBlurBackgroundEnable(boolean blurBackgroundEnable)
+
+设置是否允许BasePopup弹出时模糊背景。
+
+<br>
+
+**Demo：**
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/blur/blurBackground.gif"  height="360"/> 
+
+<br>
+
+### setBlurBackgroundEnable(boolean blurBackgroundEnable, OnBlurOptionInitListener optionInitListener)
+
+设置是否允许BasePopup弹出时模糊背景，同时带有OnBlurOptionInitListener
+
+<br>
+
+**Demo：**
+
+**See also** [**setBlurBackgroundEnable**](#setBlurBackgroundEnableboolean-blurBackgroundEnable)
+
+<br>
