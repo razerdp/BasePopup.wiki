@@ -101,6 +101,8 @@
 
 设置弹出BasePopup时的属性动画，该方法会覆盖[**onCreateShowAnimator**](#onCreateShowAnimator)返回的动画。<li><b>如果时存在showAnimation和showAnimator，BasePopup会抛弃showAnimator，执行showAnimation。</b></li>
 
+<br>
+
 **Demo：**
 
 **See also** [**setShowAnimation**](#setshowanimationanimation-showanimation)
@@ -111,6 +113,8 @@
 
 设置退出BasePopup时的动画，该方法会覆盖[**onCreateDismissAnimation**](#onCreateDismissAnimation)返回的动画。
 
+<br>
+
 **Demo：**
 
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/animate/dismissAnimation.gif"  height="360"/> 
@@ -120,6 +124,8 @@
 ### setDismissAnimator(Animator dismissAnimator)
 
 设置退出BasePopup时的属性动画，该方法会覆盖[**onCreateDismissAnimator**](#onCreateDismissAnimator)返回的动画。<li><b>如果时存在dismissAnimation和dismissAnimator，BasePopup会抛弃dismissAnimator，执行dismissAnimation。</b></li>
+
+<br>
 
 **Demo：**
 
