@@ -18,7 +18,7 @@
 | / | [**setBlurBackgroundEnable**](#setBlurBackgroundEnableboolean-blurBackgroundEnable)(boolean blurBackgroundEnable)<br><br>设置是否允许BasePopup弹出时模糊背景。 |
 | / | [**setBlurBackgroundEnable**](#setblurbackgroundenableboolean-blurbackgroundenable-onbluroptioninitlistener-optioninitlistener)(boolean blurBackgroundEnable, OnBlurOptionInitListener optionInitListener)<br><br>设置是否允许BasePopup弹出时模糊背景，同时带有[**OnBlurOptionInitListener**](#OnBlurOptionInitListener) |
 | / | [**setBlurOption**](#setbluroptionpopupbluroption-option)([**PopupBlurOption**](#PopupBlurOption) option)<br><br>设置BasePopup的模糊配置，模糊配置请参考[**PopupBlurOption**](#PopupBlurOption) |
-| / | [**setBackgroundColor**]((#setBackgroundColor)(int color)<br><br>设置BasePopup背景颜色。 |
+| / | [**setBackgroundColor**]((#setBackgroundColor)(int color)<br><br>设置BasePopup背景颜色，默认颜色**#8f000000**。 |
 | / | [**setBackground**]((#setBackground(int drawableIds))(int drawableIds)<br><br>设置BasePopup背景Drawable，传入resourceId。 |
 | / | [**setBackground**]((#setBackground(Drawable background))(Drawable background)<br><br>设置BasePopup背景Drawable。 |
 | / | [**setAutoShowInputMethod**](#setAutoShowInputMethod)(EditText editText, boolean autoShow)<br><br>设置BasePopup在弹出时是否自动打开输入法。（当存在EditText） |
@@ -172,3 +172,40 @@
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/blur/blurView.gif"  height="480"/> 
 
 <br>
+
+### setBackgroundColor(int color)
+
+设置BasePopup背景颜色，默认颜色**#8f000000**。
+
+<br>
+
+**Demo：**
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/background/color.gif"  height="480"/> 
+
+<br>
+
+### setBackground(int drawableIds)
+
+设置BasePopup背景Drawable，传入resourceId，**如果传值为0，则无背景**
+
+**Demo：**
+
+**See also** [**setBackground**](#setBackgrounddrawable-background)
+
+<br>
+
+### setBackground(Drawable background)
+
+设置BasePopup背景Drawable。
+ 
+ - 背景Drawable的ScaleType固定为**ScaleType.MATRIX**，目前没开放相关API以供修改。
+
+<br>
+
+**Demo：**
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/background/drawable.gif"  height="480"/> 
+
+<br>
+
