@@ -18,9 +18,9 @@
 | / | [**setBlurBackgroundEnable**](#setBlurBackgroundEnableboolean-blurBackgroundEnable)(boolean blurBackgroundEnable)<br><br>设置是否允许BasePopup弹出时模糊背景。 |
 | / | [**setBlurBackgroundEnable**](#setblurbackgroundenableboolean-blurbackgroundenable-onbluroptioninitlistener-optioninitlistener)(boolean blurBackgroundEnable, OnBlurOptionInitListener optionInitListener)<br><br>设置是否允许BasePopup弹出时模糊背景，同时带有[**OnBlurOptionInitListener**](#OnBlurOptionInitListener) |
 | / | [**setBlurOption**](#setbluroptionpopupbluroption-option)([**PopupBlurOption**](#PopupBlurOption) option)<br><br>设置BasePopup的模糊配置，模糊配置请参考[**PopupBlurOption**](#PopupBlurOption) |
-| / | [**setBackgroundColor**]((#setBackgroundColor)(int color)<br><br>设置BasePopup背景颜色，默认颜色**#8f000000**。 |
-| / | [**setBackground**]((#setBackground(int drawableIds))(int drawableIds)<br><br>设置BasePopup背景Drawable，传入resourceId。 |
-| / | [**setBackground**]((#setBackground(Drawable background))(Drawable background)<br><br>设置BasePopup背景Drawable。 |
+| / | [**setBackgroundColor**](#setbackgroundcolorint-color)(int color)<br><br>设置BasePopup背景颜色，默认颜色**#8f000000**。 |
+| / | [**setBackground**](#setbackgroundint-drawableids)(int drawableIds)<br><br>设置BasePopup背景Drawable，传入resourceId。 |
+| / | [**setBackground**](#setbackgrounddrawable-background)(Drawable background)<br><br>设置BasePopup背景Drawable。 |
 | / | [**setAutoShowInputMethod**](#setAutoShowInputMethod)(EditText editText, boolean autoShow)<br><br>设置BasePopup在弹出时是否自动打开输入法。（当存在EditText） |
 | / | [**setSoftInputMode**](#setSoftInputMode)(int softInputMode)<br><br>设置输入法适配flag。 |
 | / | [**setAdjustInputMethod**](#setAdjustInputMethod(boolean needAdjust))(boolean needAdjust)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
