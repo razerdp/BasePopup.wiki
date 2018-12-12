@@ -21,11 +21,10 @@
 | / | [**setBackgroundColor**](#setbackgroundcolorint-color)(int color)<br><br>设置BasePopup背景颜色，默认颜色**#8f000000**。 |
 | / | [**setBackground**](#setbackgroundint-drawableids)(int drawableIds)<br><br>设置BasePopup背景Drawable，传入resourceId。 |
 | / | [**setBackground**](#setbackgrounddrawable-background)(Drawable background)<br><br>设置BasePopup背景Drawable。 |
-| / | [**setAutoShowInputMethod**](#setAutoShowInputMethod)(EditText editText, boolean autoShow)<br><br>设置BasePopup在弹出时是否自动打开输入法。（当存在EditText） |
-| / | [**setSoftInputMode**](#setSoftInputMode)(int softInputMode)<br><br>设置输入法适配flag。 |
-| / | [**setAdjustInputMethod**](#setAdjustInputMethod(boolean needAdjust))(boolean needAdjust)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
-| / | [**setAdjustInputMethod**]((#setAdjustInputMethod(boolean needAdjust, int flag))(boolean needAdjust, int flag)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整，同时传入softInputMode。 |
-| / | [**setAdjustInputMethod**]((#setAdjustInputMethod(boolean needAdjust))(boolean needAdjust)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
+| / | [**setAutoShowInputMethod**](#setautoshowinputmethodedittext-edittext-boolean-autoshow)(EditText editText, boolean autoShow)<br><br>设置BasePopup在弹出时是否自动打开输入法。（当存在EditText） |
+| / | [**setSoftInputMode**](#setsoftinputmodeint-softinputmode)(int softInputMode)<br><br>设置输入法适配flag。 |
+| / | [**setAdjustInputMethod**](#setadjustinputmethodboolean-needadjust)(boolean needAdjust)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
+| / | [**setAdjustInputMethod**](#setadjustinputmethodboolean-needadjust-int-flag)(boolean needAdjust, int flag)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整，同时传入softInputMode。 |
 | / | [**setAlignBackground**](#setAlignBackground)(boolean isAlignBackground)<br><br>设置BasePopup的背景是否对齐到ContentView所处位置，默认情况下背景铺满整个屏幕。<li>**该方法仅对背景颜色层有效，对模糊层无效。**</li> |
 | / | [**setAllowDismissWhenTouchOutside**](#setAllowDismissWhenTouchOutside)(boolean dismissWhenTouchOutside)<br><br>设置是否允许点击BasePopup**外部**时触发dismiss。<br>**【注】：此处外部指contentView外。** |
 | / | [**setAllowInterceptTouchEvent**](#setAllowInterceptTouchEvent)setAllowInterceptTouchEvent(boolean touchable)<br><br>设置是否允许BasePopup拦截事件，默认拦截。<br>**【注】：如果不拦截事件，则背景层将会被去除（如果存在背景层又可以点击外部，这在交互和逻辑上是冲突的），去除背景层自2.1.0版本开始生效。** |
@@ -109,7 +108,9 @@
 
 **Demo：**
 
-**See also** [**setShowAnimation**](#setshowanimationanimation-showanimation)
+**See also** 
+
+>[**setShowAnimation**](#setshowanimationanimation-showanimation)
 
 <br>
 
@@ -133,7 +134,9 @@
 
 **Demo：**
 
-**See also** [**setDismissAnimation**](#setDismissAnimationanimation-dismissAnimation)
+**See also**
+
+>[**setDismissAnimation**](#setDismissAnimationanimation-dismissAnimation)
 
 <br>
 
@@ -157,7 +160,9 @@
 
 **Demo：**
 
-**See also** [**setBlurBackgroundEnable**](#setBlurBackgroundEnableboolean-blurBackgroundEnable)
+**See also** 
+
+>[**setBlurBackgroundEnable**](#setBlurBackgroundEnableboolean-blurBackgroundEnable)
 
 <br>
 
@@ -191,7 +196,9 @@
 
 **Demo：**
 
-**See also** [**setBackground**](#setBackgrounddrawable-background)
+**See also** 
+
+>[**setBackground**](#setBackgrounddrawable-background)
 
 <br>
 
@@ -229,7 +236,9 @@
 
 **Demo：**
 
-**See also**[setAdjustInputMethod](#setAdjustInputMethodboolean-needAdjust-int-flag)
+**See also**
+
+>[setAdjustInputMethod](#setAdjustInputMethodboolean-needAdjust-int-flag)
 
 <br>
 
@@ -242,7 +251,9 @@
 
 <br>
 
-**See also**[setAdjustInputMethod](#setAdjustInputMethodboolean-needAdjust-int-flag)
+**See also**
+
+>[**setAdjustInputMethod**](#setAdjustInputMethodboolean-needAdjust-int-flag)
 
 <br>
 
