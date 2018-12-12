@@ -27,8 +27,8 @@
  * [**setDismissAnimator**](https://github.com/razerdp/BasePopup/wiki/API#setdismissanimatoranimator-dismissanimator)
  * [**setBlurBackgroundEnable**](https://github.com/razerdp/BasePopup/wiki/API#setblurbackgroundenableboolean-blurbackgroundenable)
  * [**setBlurOption**](https://github.com/razerdp/BasePopup/wiki/API#setbluroptionpopupbluroption-option)
- * setBackgroundColor
- * setBackground
+ * [**setBackgroundColor**](https://github.com/razerdp/BasePopup/wiki/API#setbackgroundcolorint-color)
+ * [**setBackground**](https://github.com/razerdp/BasePopup/wiki/API#setbackgroundint-drawableids)
  * setAutoShowInputMethod
  * setSoftInputMode
  * setAdjustInputMethod
