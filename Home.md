@@ -42,4 +42,7 @@
 
 #### 感谢
 
+ - 感谢FastBlur的作者开源的方法：[源码](https://github.com/paveldudka/blurring/blob/master/app/src/main/java/com/paveldudka/util/FastBlur.java)
+ - 感谢[@Guolei1130](https://github.com/Guolei1130)的绕过Api限制的方法，文章地址：[android_p_no_sdkapi_support](https://github.com/Guolei1130/android_p_no_sdkapi_support)
+ - 
  - 感谢您对我的支持，您的issue或是建议，是我持续更新的动力，愿我们可以共同进步-V-
