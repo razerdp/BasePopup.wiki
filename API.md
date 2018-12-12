@@ -52,7 +52,7 @@
 
 **Demo：**
 
-<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/showpopup/showPopupWindow.gif"  height="360"/>
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/showpopup/showPopupWindow.gif"  height="480"/>
 
 <br>
 
@@ -62,7 +62,7 @@
 
 **Demo：**
 
-<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/showpopup/showPopupWindow(v).gif"  height="360"/>
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/showpopup/showPopupWindow(v).gif"  height="480"/>
 
 <br>
 
@@ -82,7 +82,7 @@
  
  | **showPopupWindow()** | **showPopupWindow(View anchorView)** |
  | :---: | :---: |
- | <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/gravity/showPopupWindow.gif"  height="360"/> | <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/gravity/showPopupWindow(v).gif"  height="360"/> |
+ | <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/gravity/showPopupWindow.gif"  height="480"/> | <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/gravity/showPopupWindow(v).gif"  height="480"/> |
  | BasePopup显示在屏幕（DecorView）的上方并居中 | BasePopup显示在anchorView上方，并与anchorView居中对齐 |
 
 <br>
@@ -93,7 +93,7 @@
 
 **Demo：**
 
-<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/animate/showAnimation.gif"  height="360"/> 
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/animate/showAnimation.gif"  height="480"/> 
 
 <br>
 
@@ -117,7 +117,7 @@
 
 **Demo：**
 
-<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/animate/dismissAnimation.gif"  height="360"/> 
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/animate/dismissAnimation.gif"  height="480"/> 
 
 <br>
 
@@ -141,7 +141,7 @@
 
 **Demo：**
 
-<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/blur/blurBackground.gif"  height="360"/> 
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/blur/blurBackground.gif"  height="480"/> 
 
 <br>
 
@@ -165,6 +165,6 @@
 
 **Demo：**
 
-<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/blur/blurView.gif"  height="360"/> 
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/blur/blurView.gif"  height="480"/> 
 
 <br>
