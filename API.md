@@ -209,3 +209,52 @@
 
 <br>
 
+### setAutoShowInputMethod(EditText editText, boolean autoShow)
+
+设置BasePopup在弹出时是否自动打开输入法（如果存在EditText）。
+
+<br>
+
+**Demo：**
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/input/autoshow.gif"  height="480"/> 
+
+<br>
+
+### setSoftInputMode(int softInputMode)
+
+设置输入法适配flag，目前仅针对**WindowManager.LayoutParams.SOFT_INPUT_ADJUST_PAN**和**WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE**适配，其余情况暂不适配。
+
+<br>
+
+**Demo：**
+
+**See also**[setAdjustInputMethod](#setAdjustInputMethodboolean-needAdjust-int-flag)
+
+<br>
+
+### setAdjustInputMethod(boolean needAdjust)
+
+设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整
+
+ - 传值为true，则默认ADJUST_RESIZE
+ - 传值为false，则默认ADJUST_NOTHING
+
+<br>
+
+**See also**[setAdjustInputMethod](#setAdjustInputMethodboolean-needAdjust-int-flag)
+
+<br>
+
+### setAdjustInputMethod(boolean needAdjust, int flag)
+
+设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整，同时传入softInputMode。
+
+ - flag取值请查看`android.view.WindowManager.LayoutParams#softInputMode`
+ - 目前仅针对**WindowManager.LayoutParams.SOFT_INPUT_ADJUST_PAN**和**WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE**适配，其余情况暂不适配。
+
+<br>
+
+**Demo：**
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/input/adjust.gif"  height="480"/> 
