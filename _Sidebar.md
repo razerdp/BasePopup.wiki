@@ -29,9 +29,9 @@
  * [**setBlurOption**](https://github.com/razerdp/BasePopup/wiki/API#setbluroptionpopupbluroption-option)
  * [**setBackgroundColor**](https://github.com/razerdp/BasePopup/wiki/API#setbackgroundcolorint-color)
  * [**setBackground**](https://github.com/razerdp/BasePopup/wiki/API#setbackgroundint-drawableids)
- * setAutoShowInputMethod
- * setSoftInputMode
- * setAdjustInputMethod
+ * [**setAutoShowInputMethod**](https://github.com/razerdp/BasePopup/wiki/API#setautoshowinputmethodedittext-edittext-boolean-autoshow)
+ * [**setSoftInputMode**](https://github.com/razerdp/BasePopup/wiki/API#setsoftinputmodeint-softinputmode)
+ * [**setAdjustInputMethod**](https://github.com/razerdp/BasePopup/wiki/API#setadjustinputmethodboolean-needadjust)
  * setAlignBackground
  * setAllowDismissWhenTouchOutside
  * setAllowInterceptTouchEvent
