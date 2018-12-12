@@ -238,7 +238,7 @@
 
 **See also**
 
->[setAdjustInputMethod](#setAdjustInputMethodboolean-needAdjust-int-flag)
+>[**setAdjustInputMethod**](#setAdjustInputMethodboolean-needAdjust-int-flag)
 
 <br>
 
