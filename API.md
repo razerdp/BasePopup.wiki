@@ -6,40 +6,40 @@
 
 #### 公共方法（方法不按照字母排序，写到哪算到哪^_^）：
 
-| **返回值<br>（缺省则返回BasePopupWindow）** | **方法** |
+| **方法名** | **简述** |
 | :- | :- |
-| / | [**showPopupWindow**](#showPopupWindow)()<br><br>弹出BasePopup，无参传入，此时不与anchorView关联。 |
-| / | [**showPopupWindow**](#showpopupwindowview-anchorview)(View anchorView)<br><br>弹出BasePopup，无参传入，此时跟传入的anchorView关联，默认弹出在anchorView下方，并尝试左侧对齐。 |
-|  / | [**setPopupGravity**](#setpopupgravityint-popupgravity)(int popupGravity)<br><br>指定BasePopup的Gravity。 |
-|  / | [**setShowAnimation**](#setshowanimationanimation-showanimation)(Animation showAnimation)<br><br>设置弹出BasePopup时的动画，该方法会覆盖[**onCreateShowAnimation**](#onCreateShowAnimation)返回的动画。 |
-| / | [**setShowAnimator**](#setshowanimatoranimator-showanimator)(Animator showAnimator)<br><br>设置弹出BasePopup时的属性动画，该方法会覆盖[**onCreateShowAnimator**](#onCreateShowAnimator)返回的动画。<li><b>如果时存在showAnimation和showAnimator，BasePopup会抛弃showAnimator，执行showAnimation。</b></li> |
-| / | [**setDismissAnimation**](#setdismissanimationanimation-dismissanimation)(Animation dismissAnimation)<br><br>设置退出BasePopup时的动画，该方法会覆盖[**onCreateDismissAnimation**](#onCreateDismissAnimation)返回的动画 |
-| / | [**setDismissAnimator**](#setdismissanimatoranimator-dismissanimator)(Animator dismissAnimator)<br><br>设置退出BasePopup时的属性动画，该方法会覆盖[**onCreateDismissAnimator**](#onCreateDismissAnimator)返回的动画。<li><b>如果时存在dismissAnimation和dismissAnimator，BasePopup会抛弃dismissAnimator，执行dismissAnimation。</b></li> |
-| / | [**setBlurBackgroundEnable**](#setBlurBackgroundEnableboolean-blurBackgroundEnable)(boolean blurBackgroundEnable)<br><br>设置是否允许BasePopup弹出时模糊背景。 |
-| / | [**setBlurBackgroundEnable**](#setblurbackgroundenableboolean-blurbackgroundenable-onbluroptioninitlistener-optioninitlistener)(boolean blurBackgroundEnable, OnBlurOptionInitListener optionInitListener)<br><br>设置是否允许BasePopup弹出时模糊背景，同时带有[**OnBlurOptionInitListener**](#OnBlurOptionInitListener) |
-| / | [**setBlurOption**](#setbluroptionpopupbluroption-option)([**PopupBlurOption**](#PopupBlurOption) option)<br><br>设置BasePopup的模糊配置，模糊配置请参考[**PopupBlurOption**](#PopupBlurOption) |
-| / | [**setBackgroundColor**](#setbackgroundcolorint-color)(int color)<br><br>设置BasePopup背景颜色，默认颜色**#8f000000**。 |
-| / | [**setBackground**](#setbackgroundint-drawableids)(int drawableIds)<br><br>设置BasePopup背景Drawable，传入resourceId。 |
-| / | [**setBackground**](#setbackgrounddrawable-background)(Drawable background)<br><br>设置BasePopup背景Drawable。 |
-| / | [**setAutoShowInputMethod**](#setautoshowinputmethodedittext-edittext-boolean-autoshow)(EditText editText, boolean autoShow)<br><br>设置BasePopup在弹出时是否自动打开输入法。（当存在EditText） |
-| / | [**setSoftInputMode**](#setsoftinputmodeint-softinputmode)(int softInputMode)<br><br>设置输入法适配flag。 |
-| / | [**setAdjustInputMethod**](#setadjustinputmethodboolean-needadjust)(boolean needAdjust)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
-| / | [**setAdjustInputMethod**](#setadjustinputmethodboolean-needadjust-int-flag)(boolean needAdjust, int flag)<br><br>设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整，同时传入softInputMode。 |
-| / | [**setAlignBackground**](#setAlignBackground)(boolean isAlignBackground)<br><br>设置BasePopup的背景是否对齐到ContentView所处位置，默认情况下背景铺满整个屏幕。<li>**该方法仅对背景颜色层有效，对模糊层无效。**</li> |
-| / | [**setAllowDismissWhenTouchOutside**](#setAllowDismissWhenTouchOutside)(boolean dismissWhenTouchOutside)<br><br>设置是否允许点击BasePopup**外部**时触发dismiss。<br>**【注】：此处外部指contentView外。** |
-| / | [**setAllowInterceptTouchEvent**](#setAllowInterceptTouchEvent)setAllowInterceptTouchEvent(boolean touchable)<br><br>设置是否允许BasePopup拦截事件，默认拦截。<br>**【注】：如果不拦截事件，则背景层将会被去除（如果存在背景层又可以点击外部，这在交互和逻辑上是冲突的），去除背景层自2.1.0版本开始生效。** |
-| / | [**setBackPressEnable**](#setBackPressEnable)(boolean backPressEnable)<br><br>设置BasePopup是否允许返回键dismiss，默认允许。 |
-| / | [**setAutoLocatePopup**](#setAutoLocatePopup)(boolean isAutoLocatePopup)<br><br>设置是否允许自动适配BasePopup位置。<br>当传值为true时，BasePopup的适配逻辑如下：**如果当前屏幕不足以完整显示您的BasePopup，则BasePopup会自行移位到其镜像位置。**<li>例如：某个BasePopup显示在某个View的下方，而屏幕下方位置不足以完整的显示BasePopup，则BasePopup会显示在View的上方。</li> |
-| / | [**setClipChildren**](#setClipChildren)(boolean clipChildren)<br><br>设置BasePopup是否裁剪contentView，默认为true，该方法常与动画配置有关。<li>传入true，contentView则会被裁剪至其绘制边界内，动画如放大动画会受到影响而无法突破其绘制范围。</li><li>传入false，contentView允许突破绘制范围。</li> |
-| / | [**setClipToScreen**](#setClipToScreen)(boolean clipToScreen)<br><br>设置BasePopup是否禁止布局到屏幕外，默认为true。<br><li>如果传入false，当contentView宽高大于屏幕宽高，在允许范围内会自动进行位移以满足限制条件，这可能会导致[**setAutoLocatePopup**](#setAutoLocatePopup)失效</li> |
-| / | [**setEventInterceptor**](#setEventInterceptor)([PopupWindowEventInterceptor](#PopupWindowEventInterceptor)<P> eventInterceptor)<br><br>添加BasePopup事件拦截器，该方法允许传入一个[PopupWindowEventInterceptor](#PopupWindowEventInterceptor)对BasePopup的内部事件进行拦截，提供用户自定义执行的操作，如计算偏移、提前测量、控制show方法等。  |
-| / | [**setOffsetX**](#setOffsetX)(int offsetX)<br><br>设置BasePopup的x方向上的偏移量。 |
-| / | [**setOffsetY**](#setOffsetY)(int offsetY)<br><br>设置BasePopup的y方向上的偏移量。 |
-| / | [**setPopupAnimationStyle**](#setPopupAnimationStyle)(int animationStyleRes)<br><br>设置PopupWindow的动画style，跟普通PopupWindow使用方法一致。<br>**不推荐使用这个方法，转由库的动画方法实现** |
-| / | [**setPopupFadeEnable**](#setPopupFadeEnable)(boolean isPopupFadeAnimate)<br><br>设置BasePopup是否淡入淡出。 |
-| / | [**setPopupWindowFullScreen**](#setPopupWindowFullScreen)(boolean isFullScreen)<br><br>设置BasePopup是否全屏显示（覆盖状态栏），默认为true。 |
-| / | [**setOnDismissListener**](#setOnDismissListener)([**OnDismissListener**](#OnDismissListener) onDismissListener)<br><br>设置dismiss监听。 |
-| / | [**setOnBeforeShowCallback**](#setOnBeforeShowCallback)([**OnBeforeShowCallback**](#OnBeforeShowCallback) mOnBeforeShowCallback)<br><br>设置BasePopup弹出前的回调。 |
+| [**showPopupWindow**](#showPopupWindow)() | 弹出BasePopup，无参传入，此时不与anchorView关联。 |
+| [**showPopupWindow**](#showpopupwindowview-anchorview)(View anchorView) | 弹出BasePopup，无参传入，此时跟传入的anchorView关联，默认弹出在anchorView下方，并尝试左侧对齐。 |
+|  [**setPopupGravity**](#setpopupgravityint-popupgravity)(int popupGravity) | 指定BasePopup的Gravity。 |
+|  [**setShowAnimation**](#setshowanimationanimation-showanimation)(Animation showAnimation) | 设置弹出BasePopup时的动画，该方法会覆盖[**onCreateShowAnimation**](#onCreateShowAnimation)返回的动画。 |
+| [**setShowAnimator**](#setshowanimatoranimator-showanimator)(Animator showAnimator) | 设置弹出BasePopup时的属性动画，该方法会覆盖[**onCreateShowAnimator**](#onCreateShowAnimator)返回的动画。<li><b>如果时存在showAnimation和showAnimator，BasePopup会抛弃showAnimator，执行showAnimation。</b></li> |
+| [**setDismissAnimation**](#setdismissanimationanimation-dismissanimation)(Animation dismissAnimation) | 设置退出BasePopup时的动画，该方法会覆盖[**onCreateDismissAnimation**](#onCreateDismissAnimation)返回的动画 |
+| [**setDismissAnimator**](#setdismissanimatoranimator-dismissanimator)(Animator dismissAnimator) | 设置退出BasePopup时的属性动画，该方法会覆盖[**onCreateDismissAnimator**](#onCreateDismissAnimator)返回的动画。<li><b>如果时存在dismissAnimation和dismissAnimator，BasePopup会抛弃dismissAnimator，执行dismissAnimation。</b></li> |
+| [**setBlurBackgroundEnable**](#setBlurBackgroundEnableboolean-blurBackgroundEnable)(boolean blurBackgroundEnable) | 设置是否允许BasePopup弹出时模糊背景。 |
+| [**setBlurBackgroundEnable**](#setblurbackgroundenableboolean-blurbackgroundenable-onbluroptioninitlistener-optioninitlistener)(boolean blurBackgroundEnable, OnBlurOptionInitListener optionInitListener) | 设置是否允许BasePopup弹出时模糊背景，同时带有[**OnBlurOptionInitListener**](#OnBlurOptionInitListener) |
+| [**setBlurOption**](#setbluroptionpopupbluroption-option)([**PopupBlurOption**](#PopupBlurOption) option) | 设置BasePopup的模糊配置，模糊配置请参考[**PopupBlurOption**](#PopupBlurOption) |
+| [**setBackgroundColor**](#setbackgroundcolorint-color)(int color) | 设置BasePopup背景颜色，默认颜色**#8f000000**。 |
+| [**setBackground**](#setbackgroundint-drawableids)(int drawableIds) | 设置BasePopup背景Drawable，传入resourceId。 |
+| [**setBackground**](#setbackgrounddrawable-background)(Drawable background) | 设置BasePopup背景Drawable。 |
+| [**setAutoShowInputMethod**](#setautoshowinputmethodedittext-edittext-boolean-autoshow)(EditText editText, boolean autoShow) | 设置BasePopup在弹出时是否自动打开输入法。（当存在EditText） |
+| [**setSoftInputMode**](#setsoftinputmodeint-softinputmode)(int softInputMode) | 设置输入法适配flag。 |
+| [**setAdjustInputMethod**](#setadjustinputmethodboolean-needadjust)(boolean needAdjust) | 设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
+| [**setAdjustInputMethod**](#setadjustinputmethodboolean-needadjust-int-flag)(boolean needAdjust, int flag) | 设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整，同时传入softInputMode。 |
+| [**setAlignBackground**](#setAlignBackground)(boolean isAlignBackground) | 设置BasePopup的背景是否对齐到ContentView所处位置，默认情况下背景铺满整个屏幕。<li>**该方法仅对背景颜色层有效，对模糊层无效。**</li> |
+| [**setAllowDismissWhenTouchOutside**](#setAllowDismissWhenTouchOutside)(boolean dismissWhenTouchOutside) | 设置是否允许点击BasePopup**外部**时触发dismiss。<br>**【注】：此处外部指contentView外。** |
+| [**setAllowInterceptTouchEvent**](#setAllowInterceptTouchEvent)setAllowInterceptTouchEvent(boolean touchable) | 设置是否允许BasePopup拦截事件，默认拦截。<br>**【注】：如果不拦截事件，则背景层将会被去除（如果存在背景层又可以点击外部，这在交互和逻辑上是冲突的），去除背景层自2.1.0版本开始生效。** |
+| [**setBackPressEnable**](#setBackPressEnable)(boolean backPressEnable) | 设置BasePopup是否允许返回键dismiss，默认允许。 |
+| [**setAutoLocatePopup**](#setAutoLocatePopup)(boolean isAutoLocatePopup) | 设置是否允许自动适配BasePopup位置。<br>当传值为true时，BasePopup的适配逻辑如下：**如果当前屏幕不足以完整显示您的BasePopup，则BasePopup会自行移位到其镜像位置。**<li>例如：某个BasePopup显示在某个View的下方，而屏幕下方位置不足以完整的显示BasePopup，则BasePopup会显示在View的上方。</li> |
+| [**setClipChildren**](#setClipChildren)(boolean clipChildren) | 设置BasePopup是否裁剪contentView，默认为true，该方法常与动画配置有关。<li>传入true，contentView则会被裁剪至其绘制边界内，动画如放大动画会受到影响而无法突破其绘制范围。</li><li>传入false，contentView允许突破绘制范围。</li> |
+| [**setClipToScreen**](#setClipToScreen)(boolean clipToScreen) | 设置BasePopup是否禁止布局到屏幕外，默认为true。<br><li>如果传入false，当contentView宽高大于屏幕宽高，在允许范围内会自动进行位移以满足限制条件，这可能会导致[**setAutoLocatePopup**](#setAutoLocatePopup)失效</li> |
+| [**setEventInterceptor**](#setEventInterceptor)([PopupWindowEventInterceptor](#PopupWindowEventInterceptor)<P> eventInterceptor) | 添加BasePopup事件拦截器，该方法允许传入一个[PopupWindowEventInterceptor](#PopupWindowEventInterceptor)对BasePopup的内部事件进行拦截，提供用户自定义执行的操作，如计算偏移、提前测量、控制show方法等。  |
+| [**setOffsetX**](#setOffsetX)(int offsetX) | 设置BasePopup的x方向上的偏移量。 |
+| [**setOffsetY**](#setOffsetY)(int offsetY) | 设置BasePopup的y方向上的偏移量。 |
+| [**setPopupAnimationStyle**](#setPopupAnimationStyle)(int animationStyleRes) | 设置PopupWindow的动画style，跟普通PopupWindow使用方法一致。<br>**不推荐使用这个方法，转由库的动画方法实现** |
+| [**setPopupFadeEnable**](#setPopupFadeEnable)(boolean isPopupFadeAnimate) | 设置BasePopup是否淡入淡出。 |
+| [**setPopupWindowFullScreen**](#setPopupWindowFullScreen)(boolean isFullScreen) | 设置BasePopup是否全屏显示（覆盖状态栏），默认为true。 |
+| [**setOnDismissListener**](#setOnDismissListener)([**OnDismissListener**](#OnDismissListener) onDismissListener) | 设置dismiss监听。 |
+| [**setOnBeforeShowCallback**](#setOnBeforeShowCallback)([**OnBeforeShowCallback**](#OnBeforeShowCallback) mOnBeforeShowCallback) | 设置BasePopup弹出前的回调。 |
 
 #### 其他
 
