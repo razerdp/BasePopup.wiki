@@ -282,7 +282,7 @@
 
 **Demo：**
 
-<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/input/alignbg.gif"  height="480"/> 
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/align/alignbg.gif"  height="480"/> 
 
 <br>
 
@@ -296,6 +296,6 @@
 
 **Demo：**
 
-<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/input/dismissoutside.gif"  height="480"/> 
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/dismissoutside/dismissoutside.gif"  height="480"/> 
 
 <br>
