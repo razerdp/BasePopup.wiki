@@ -27,10 +27,10 @@
 | [**setAdjustInputMethod**](#setadjustinputmethodboolean-needadjust-int-flag)(boolean needAdjust, int flag) | 设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整，同时传入softInputMode。 |
 | [**setAlignBackground**](#setAlignBackgroundboolean-isAlignBackground)(boolean isAlignBackground) | 设置BasePopup的背景是否对齐到ContentView所处位置，默认情况下背景铺满整个屏幕。<li>**该方法仅对背景颜色层有效，对模糊层无效。**</li> |
 | [**setAllowDismissWhenTouchOutside**](#setAllowDismissWhenTouchOutsideboolean-dismissWhenTouchOutside)(boolean dismissWhenTouchOutside) | 设置是否允许点击BasePopup**外部**时触发dismiss。<br>**【注】：此处外部指contentView外。** |
-| [**setAllowInterceptTouchEvent**](#setAllowInterceptTouchEvent)setAllowInterceptTouchEvent(boolean touchable) | 设置是否允许BasePopup拦截事件，默认拦截。<br>**【注】：如果不拦截事件，则背景层将会被去除（如果存在背景层又可以点击外部，这在交互和逻辑上是冲突的），去除背景层自2.1.0版本开始生效。** |
-| [**setBackPressEnable**](#setBackPressEnable)(boolean backPressEnable) | 设置BasePopup是否允许返回键dismiss，默认允许。 |
-| [**setAutoLocatePopup**](#setAutoLocatePopup)(boolean isAutoLocatePopup) | 设置是否允许自动适配BasePopup位置。<br>当传值为true时，BasePopup的适配逻辑如下：**如果当前屏幕不足以完整显示您的BasePopup，则BasePopup会自行移位到其镜像位置。**<li>例如：某个BasePopup显示在某个View的下方，而屏幕下方位置不足以完整的显示BasePopup，则BasePopup会显示在View的上方。</li> |
-| [**setClipChildren**](#setClipChildren)(boolean clipChildren) | 设置BasePopup是否裁剪contentView，默认为true，该方法常与动画配置有关。<li>传入true，contentView则会被裁剪至其绘制边界内，动画如放大动画会受到影响而无法突破其绘制范围。</li><li>传入false，contentView允许突破绘制范围。</li> |
+| [**setAllowInterceptTouchEvent**](#setAllowInterceptTouchEventboolean-touchable)(boolean touchable) | 设置是否允许BasePopup拦截事件，默认拦截。<br>**【注】：如果不拦截事件，则背景层将会被去除（如果存在背景层又可以点击外部，这在交互和逻辑上是冲突的），去除背景层自2.1.0版本开始生效。** |
+| [**setBackPressEnable**](#setBackPressEnableboolean-backPressEnable)(boolean backPressEnable) | 设置BasePopup是否允许返回键dismiss，默认允许。 |
+| [**setAutoLocatePopup**](#setAutoLocatePopupboolean-isAutoLocatePopup)(boolean isAutoLocatePopup) | 设置是否允许自动适配BasePopup位置。<br>当传值为true时，BasePopup的适配逻辑如下：**如果当前屏幕不足以完整显示您的BasePopup，则BasePopup会自行移位到其镜像位置。** |
+| [**setClipChildren**](#setClipChildrenboolean-clipChildren)(boolean clipChildren) | 设置BasePopup是否裁剪contentView，默认为true，该方法常与动画配置有关。<li>传入true，contentView则会被裁剪至其绘制边界内，动画如放大动画会受到影响而无法突破其绘制范围。</li><li>传入false，contentView允许突破绘制范围。</li> |
 | [**setClipToScreen**](#setClipToScreen)(boolean clipToScreen) | 设置BasePopup是否禁止布局到屏幕外，默认为true。<br><li>如果传入false，当contentView宽高大于屏幕宽高，在允许范围内会自动进行位移以满足限制条件，这可能会导致[**setAutoLocatePopup**](#setAutoLocatePopup)失效</li> |
 | [**setEventInterceptor**](#setEventInterceptor)([PopupWindowEventInterceptor](#PopupWindowEventInterceptor)<P> eventInterceptor) | 添加BasePopup事件拦截器，该方法允许传入一个[PopupWindowEventInterceptor](#PopupWindowEventInterceptor)对BasePopup的内部事件进行拦截，提供用户自定义执行的操作，如计算偏移、提前测量、控制show方法等。  |
 | [**setOffsetX**](#setOffsetX)(int offsetX) | 设置BasePopup的x方向上的偏移量。 |
@@ -297,5 +297,66 @@
 **Demo：**
 
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/dismissoutside/dismissoutside.gif"  height="480"/> 
+
+<br>
+
+### setAllowInterceptTouchEvent(boolean touchable)
+
+设置是否允许BasePopup拦截事件，默认拦截。
+
+ - 【注】：如果不拦截事件，则背景层将会被去除（如果存在背景层又可以点击外部，这在交互和逻辑上是冲突的），去除背景层自2.1.0版本开始生效。
+
+>在2.1.0之前的版本中，是允许同时拥有背景和不拦截事件的，之所以从2.1.0后去除，是为了跟官方逻辑对齐。受到**FLAG_NOT_TOUCH_MODAL**和**FLAG_WATCH_OUTSIDE_TOUCH**两个window flag的影响，该标志只针对PopupWindow区域内有影响，在2.1.0之前因为采取了黑科技手法所以可以实现并存（每次内部自动addView，导致两重PopupWindow），2.1.0之后决定跟官方保持一致。
+
+<br>
+
+**Demo：**
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/touchintercept/touchintercept.gif"  height="480"/> 
+
+<br>
+
+### setBackPressEnable(boolean backPressEnable)
+
+设置BasePopup是否允许返回键dismiss，默认允许。
+
+<br>
+
+**Demo：**
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/backpressenable/backpress.gif"  height="480"/> 
+
+<br>
+
+### setAutoLocatePopup(boolean isAutoLocatePopup)
+
+设置是否允许自动适配BasePopup位置。
+
+ - 当传值为true时，BasePopup的适配逻辑如下：
+
+  - 如果当前屏幕不足以完整显示您的BasePopup，则BasePopup会自行移位到其镜像位置。
+
+>例如：某个BasePopup显示在某个View的下方，而屏幕下方位置不足以完整的显示BasePopup，则BasePopup会显示在View的上方。
+
+<br>
+
+**Demo：**
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/autolocated/autolocated.gif"  height="480"/> 
+
+<br>
+
+### setClipChildren(boolean clipChildren)
+
+设置BasePopup是否裁剪contentView，默认为true，该方法常与动画配置有关。
+
+ - 传入true，contentView则会被裁剪至其绘制边界内，动画如放大动画会受到影响而无法突破其绘制范围。
+ - 传入false，contentView允许突破绘制范围。
+
+<br>
+
+**Demo：**
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/clipchildren/clipchildren.gif"  height="480"/> 
 
 <br>
