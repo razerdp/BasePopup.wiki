@@ -32,12 +32,12 @@
  * [**setAutoShowInputMethod**](https://github.com/razerdp/BasePopup/wiki/API#setautoshowinputmethodedittext-edittext-boolean-autoshow)
  * [**setSoftInputMode**](https://github.com/razerdp/BasePopup/wiki/API#setsoftinputmodeint-softinputmode)
  * [**setAdjustInputMethod**](https://github.com/razerdp/BasePopup/wiki/API#setadjustinputmethodboolean-needadjust)
- * setAlignBackground
- * setAllowDismissWhenTouchOutside
- * setAllowInterceptTouchEvent
- * setBackPressEnable
- * setAutoLocatePopup
- * setClipChildren
+ * [**setAlignBackground**](https://github.com/razerdp/BasePopup/wiki/API#setalignbackgroundboolean-isalignbackground)
+ * [**setAllowDismissWhenTouchOutside**](https://github.com/razerdp/BasePopup/wiki/API#setallowdismisswhentouchoutsideboolean-dismisswhentouchoutside)
+ * [**setAllowInterceptTouchEvent**](https://github.com/razerdp/BasePopup/wiki/API#setallowintercepttoucheventboolean-touchable)
+ * [**setBackPressEnable**](https://github.com/razerdp/BasePopup/wiki/API#setbackpressenableboolean-backpressenable)
+ * [**setAutoLocatePopup**](https://github.com/razerdp/BasePopup/wiki/API#setautolocatepopupboolean-isautolocatepopup)
+ * [**setClipChildren**](https://github.com/razerdp/BasePopup/wiki/API#setclipchildrenboolean-clipchildren)
  * setClipToScreen
  * setEventInterceptor
  * setOffsetX
