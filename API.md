@@ -425,6 +425,7 @@
 ***
 
 <br>
+
 ### setAutoLocatePopup(boolean isAutoLocatePopup)
 
 设置是否允许自动适配BasePopup位置。
