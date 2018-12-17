@@ -73,6 +73,10 @@
 
 <br>
 
+***
+
+<br>
+
 ### showPopupWindow(View anchorView)
 
 弹出BasePopup，无参传入，此时跟传入的anchorView关联，默认弹出在anchorView下方，并尝试左侧对齐。
@@ -80,6 +84,10 @@
 **Demo：**
 
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/showpopup/showPopupWindow(v).gif"  height="480"/>
+
+<br>
+
+***
 
 <br>
 
@@ -104,6 +112,10 @@
 
 <br>
 
+***
+
+<br>
+
 ### setShowAnimation(Animation showAnimation)
 
 设置弹出BasePopup时的动画，该方法会覆盖[**onCreateShowAnimation**](#onCreateShowAnimation)返回的动画。
@@ -111,6 +123,10 @@
 **Demo：**
 
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/animate/showAnimation.gif"  height="480"/> 
+
+<br>
+
+***
 
 <br>
 
@@ -128,6 +144,10 @@
 
 <br>
 
+***
+
+<br>
+
 ### setDismissAnimation(Animation dismissAnimation)
 
 设置退出BasePopup时的动画，该方法会覆盖[**onCreateDismissAnimation**](#onCreateDismissAnimation)返回的动画。
@@ -137,6 +157,10 @@
 **Demo：**
 
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/animate/dismissAnimation.gif"  height="480"/> 
+
+<br>
+
+***
 
 <br>
 
@@ -154,6 +178,10 @@
 
 <br>
 
+***
+
+<br>
+
 ### setBlurBackgroundEnable(boolean blurBackgroundEnable)
 
 设置是否允许BasePopup弹出时模糊背景。
@@ -163,6 +191,10 @@
 **Demo：**
 
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/blur/blurBackground.gif"  height="480"/> 
+
+<br>
+
+***
 
 <br>
 
@@ -180,6 +212,10 @@
 
 <br>
 
+***
+
+<br>
+
 ### setBlurOption(PopupBlurOption option)
 
 设置BasePopup的模糊配置，模糊配置请参考[**PopupBlurOption**](#PopupBlurOption)
@@ -189,6 +225,10 @@
 **Demo：**
 
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/blur/blurView.gif"  height="480"/> 
+
+<br>
+
+***
 
 <br>
 
@@ -204,6 +244,10 @@
 
 <br>
 
+***
+
+<br>
+
 ### setBackground(int drawableIds)
 
 设置BasePopup背景Drawable，传入resourceId，**如果传值为0，则无背景**
@@ -213,6 +257,10 @@
 **See also** 
 
 >[**setBackground**](#setBackgrounddrawable-background)
+
+<br>
+
+***
 
 <br>
 
@@ -230,6 +278,10 @@
 
 <br>
 
+***
+
+<br>
+
 ### setAutoShowInputMethod(EditText editText, boolean autoShow)
 
 设置BasePopup在弹出时是否自动打开输入法（如果存在EditText）。
@@ -239,6 +291,10 @@
 **Demo：**
 
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/input/autoshow.gif"  height="480"/> 
+
+<br>
+
+***
 
 <br>
 
@@ -253,6 +309,10 @@
 **See also**
 
 >[**setAdjustInputMethod**](#setAdjustInputMethodboolean-needAdjust-int-flag)
+
+<br>
+
+***
 
 <br>
 
@@ -271,6 +331,10 @@
 
 <br>
 
+***
+
+<br>
+
 ### setAdjustInputMethod(boolean needAdjust, int flag)
 
 设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整，同时传入softInputMode。
@@ -283,6 +347,10 @@
 **Demo：**
 
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/input/adjust.gif"  height="480"/> 
+
+<br>
+
+***
 
 <br>
 
@@ -300,6 +368,10 @@
 
 <br>
 
+***
+
+<br>
+
 ### setAllowDismissWhenTouchOutside(boolean dismissWhenTouchOutside)
 
 设置是否允许点击BasePopup外部时触发dismiss
@@ -311,6 +383,10 @@
 **Demo：**
 
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/dismissoutside/dismissoutside.gif"  height="480"/> 
+
+<br>
+
+***
 
 <br>
 
@@ -330,6 +406,10 @@
 
 <br>
 
+***
+
+<br>
+
 ### setBackPressEnable(boolean backPressEnable)
 
 设置BasePopup是否允许返回键dismiss，默认允许。
@@ -342,6 +422,9 @@
 
 <br>
 
+***
+
+<br>
 ### setAutoLocatePopup(boolean isAutoLocatePopup)
 
 设置是否允许自动适配BasePopup位置。
@@ -360,6 +443,10 @@
 
 <br>
 
+***
+
+<br>
+
 ### setClipChildren(boolean clipChildren)
 
 设置BasePopup是否裁剪contentView，默认为true，该方法常与动画配置有关。
@@ -372,6 +459,10 @@
 **Demo：**
 
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/clipchildren/clipchildren.gif"  height="480"/> 
+
+<br>
+
+***
 
 <br>
 
@@ -389,9 +480,19 @@
 
 <br>
 
+***
+
+<br>
+
 ### setEventInterceptor(PopupWindowEventInterceptor eventInterceptor)
 
 添加BasePopup事件拦截器，该方法允许传入一个PopupWindowEventInterceptor对BasePopup的内部事件进行拦截，提供用户自定义执行的操作，如计算偏移、提前测量、控制show方法等。
+
+<br>
+
+***
+
+<br>
 
 ### setOffsetX(int offsetX)
 
@@ -402,6 +503,10 @@
 **Demo：**
 
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/offset/offset.gif"  height="480"/> 
+
+<br>
+
+***
 
 <br>
 
@@ -417,9 +522,17 @@
 
 <br>
 
+***
+
+<br>
+
 ### setPopupAnimationStyle(int animationStyleRes)
 
 设置PopupWindow的动画style，跟普通PopupWindow使用方法一致。**不推荐使用这个方法，转由库的动画方法实现**
+
+<br>
+
+***
 
 <br>
 
@@ -429,9 +542,17 @@
 
 <br>
 
+***
+
+<br>
+
 ### setPopupWindowFullScreen(boolean isFullScreen)
 
 设置BasePopup是否全屏显示（覆盖状态栏），默认为**true**。
+
+<br>
+
+***
 
 <br>
 
@@ -441,8 +562,16 @@
 
 <br>
 
+***
+
+<br>
+
 ### setOnBeforeShowCallback(OnBeforeShowCallback mOnBeforeShowCallback)
 
 设置BasePopup弹出前的回调。
+
+<br>
+
+***
 
 <br>
