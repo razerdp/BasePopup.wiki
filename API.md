@@ -55,6 +55,12 @@
 | [**onCreateDismissAnimator**](#onCreateDismissAnimator) | 该方法决定您的PopupWindow将会以怎样的属性动画消失，返回**null**则不执行动画。 |
 
 
+<br>
+
+***
+***
+
+<br>
 
 
 ### showPopupWindow()
