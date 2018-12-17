@@ -574,5 +574,46 @@
 <br>
 
 ***
+***
 
 <br>
+<br>
+
+### PopupWindowEventInterceptor
+
+允许用户通过[**setEventInterceptor**](#setEventInterceptorPopupWindowEventInterceptor-eventInterceptor)来配置一个BasePopup内部适配的拦截器，通过拦截器进行自定义适配，其中拦截器方法包括：
+
+  - onPreMeasurePopupView：允许用户拦截BasePopup预测量过程
+    - `basePopupWindow`：BasePopupWindow对象
+    - `contentView`：contentView
+    - `width`：BasePopup默认预测量contentView的宽度
+    - `height`：BasePopup默认预测量contentView的高度
+
+  - onTryToShowPopup：允许用户拦截BasePopup的show过程
+    - `basePopupWindow`：BasePopupWindow对象
+    - `popupWindow`：BasePopup内部**PopupWindow**对象
+    - `anchorView`：关联的锚点View
+    - `gravity`：[**gravity**](#setpopupgravityint-popupgravity)
+    - `offsetX`：用户设置的水平偏移量
+    - `offsetY`：用户设置的垂直偏移量
+
+  - onCalculateOffset：允许用户拦截BasePopup默认的偏移计算过程
+    - `basePopupWindow`：BasePopupWindow对象
+    - `anchorView`：关联的锚点View
+    - `offsetX`：用户设置的水平偏移量
+    - `offsetY`：用户设置的垂直偏移量
+
+  - onCalculateOffsetResult：提供BasePopup偏移量计算结果回调，允许用户在回调中做弹出前最后一次修正
+    - `basePopupWindow`：BasePopupWindow对象
+    - `anchorView`：关联的锚点View
+    - `offsetResult`：BasePopup默认计算的偏移量
+    - `offsetX`：用户设置的水平偏移量
+    - `offsetY`：用户设置的垂直偏移量
+
+  - onKeyboardChangeResult：提供BasePopup针对键盘适配的偏移计算结果回调，允许用户在该回调中做偏移修正
+    - `keyboardHeight`：键盘高度
+    - `isKeyBoardVisible`：键盘是否弹出
+    - `offsetResult`：BasePopup默认计算contentView移动到完全可见状态的偏移量
+
+
+
