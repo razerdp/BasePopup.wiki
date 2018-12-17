@@ -38,7 +38,7 @@
  * [**setBackPressEnable**](https://github.com/razerdp/BasePopup/wiki/API#setbackpressenableboolean-backpressenable)
  * [**setAutoLocatePopup**](https://github.com/razerdp/BasePopup/wiki/API#setautolocatepopupboolean-isautolocatepopup)
  * [**setClipChildren**](https://github.com/razerdp/BasePopup/wiki/API#setclipchildrenboolean-clipchildren)
- * setClipToScreen
+ * [**setClipToScreen**](https://github.com/razerdp/BasePopup/wiki/API#setClipChildrenboolean-clipChildren)
  * setEventInterceptor
  * setOffsetX
  * setOffsetY
