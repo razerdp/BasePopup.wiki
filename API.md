@@ -31,13 +31,13 @@
 | [**setBackPressEnable**](#setBackPressEnableboolean-backPressEnable)(boolean backPressEnable) | 设置BasePopup是否允许返回键dismiss，默认允许。 |
 | [**setAutoLocatePopup**](#setAutoLocatePopupboolean-isAutoLocatePopup)(boolean isAutoLocatePopup) | 设置是否允许自动适配BasePopup位置。<br>当传值为true时，BasePopup的适配逻辑如下：**如果当前屏幕不足以完整显示您的BasePopup，则BasePopup会自行移位到其镜像位置。** |
 | [**setClipChildren**](#setClipChildrenboolean-clipChildren)(boolean clipChildren) | 设置BasePopup是否裁剪contentView，默认为true，该方法常与动画配置有关。<li>传入true，contentView则会被裁剪至其绘制边界内，动画如放大动画会受到影响而无法突破其绘制范围。</li><li>传入false，contentView允许突破绘制范围。</li> |
-| [**setClipToScreen**](#setClipToScreen)(boolean clipToScreen) | 设置BasePopup是否禁止布局到屏幕外，默认为true。<br><li>如果传入false，当contentView宽高大于屏幕宽高，在允许范围内会自动进行位移以满足限制条件，这可能会导致[**setAutoLocatePopup**](#setAutoLocatePopup)失效</li> |
+| [**setClipToScreen**](#setClipToScreenboolean-clipToScreen)(boolean clipToScreen) | 设置BasePopup是否禁止布局到屏幕外，默认为true。<br><li>如果传入false，当contentView宽高大于屏幕宽高，在允许范围内会自动进行位移以满足限制条件，这可能会导致[**setAutoLocatePopup**](#setautolocatepopupboolean-isautolocatepopup)失效</li> |
 | [**setEventInterceptor**](#setEventInterceptor)([PopupWindowEventInterceptor](#PopupWindowEventInterceptor)<P> eventInterceptor) | 添加BasePopup事件拦截器，该方法允许传入一个[PopupWindowEventInterceptor](#PopupWindowEventInterceptor)对BasePopup的内部事件进行拦截，提供用户自定义执行的操作，如计算偏移、提前测量、控制show方法等。  |
-| [**setOffsetX**](#setOffsetX)(int offsetX) | 设置BasePopup的x方向上的偏移量。 |
-| [**setOffsetY**](#setOffsetY)(int offsetY) | 设置BasePopup的y方向上的偏移量。 |
-| [**setPopupAnimationStyle**](#setPopupAnimationStyle)(int animationStyleRes) | 设置PopupWindow的动画style，跟普通PopupWindow使用方法一致。<br>**不推荐使用这个方法，转由库的动画方法实现** |
-| [**setPopupFadeEnable**](#setPopupFadeEnable)(boolean isPopupFadeAnimate) | 设置BasePopup是否淡入淡出。 |
-| [**setPopupWindowFullScreen**](#setPopupWindowFullScreen)(boolean isFullScreen) | 设置BasePopup是否全屏显示（覆盖状态栏），默认为true。 |
+| [**setOffsetX**](#setOffsetXint-offsetX)(int offsetX) | 设置BasePopup的x方向上的偏移量。 |
+| [**setOffsetY**](#setOffsetYint-offsetY)(int offsetY) | 设置BasePopup的y方向上的偏移量。 |
+| [**setPopupAnimationStyle**](#setPopupAnimationStyleint-animationStyleRes)(int animationStyleRes) | 设置PopupWindow的动画style，跟普通PopupWindow使用方法一致。<br>**不推荐使用这个方法，转由库的动画方法实现** |
+| [**setPopupFadeEnable**](#setPopupFadeEnableboolean-isPopupFadeAnimate)(boolean isPopupFadeAnimate) | 设置BasePopup是否淡入淡出。 |
+| [**setPopupWindowFullScreen**](#setPopupWindowFullScreenboolean-isFullScreen)(boolean isFullScreen) | 设置BasePopup是否全屏显示（覆盖状态栏），默认为true。 |
 | [**setOnDismissListener**](#setOnDismissListener)([**OnDismissListener**](#OnDismissListener) onDismissListener) | 设置dismiss监听。 |
 | [**setOnBeforeShowCallback**](#setOnBeforeShowCallback)([**OnBeforeShowCallback**](#OnBeforeShowCallback) mOnBeforeShowCallback) | 设置BasePopup弹出前的回调。 |
 
@@ -358,5 +358,78 @@
 **Demo：**
 
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/clipchildren/clipchildren.gif"  height="480"/> 
+
+<br>
+
+### setClipToScreen(boolean clipToScreen)
+
+设置BasePopup是否禁止布局到屏幕外，默认为true。
+
+ - 如果传入false，当contentView宽高大于屏幕宽高，在允许范围内会自动进行位移以满足限制条件，这可能会导致[setAutoLocatePopup](#setautolocatepopupboolean-isautolocatepopup)失效
+
+<br>
+
+**Demo：**
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/clipscreen/clipscreen.gif"  height="480"/> 
+
+<br>
+
+### setEventInterceptor(PopupWindowEventInterceptor
+eventInterceptor)
+
+添加BasePopup事件拦截器，该方法允许传入一个PopupWindowEventInterceptor对BasePopup的内部事件进行拦截，提供用户自定义执行的操作，如计算偏移、提前测量、控制show方法等。
+
+### setOffsetX(int offsetX)
+
+设置BasePopup的x方向上的偏移量。
+
+<br>
+
+**Demo：**
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/offset/offset.gif"  height="480"/> 
+
+<br>
+
+### setOffsetY(int offsetY)
+
+设置BasePopup的y方向上的偏移量。
+
+<br>
+
+**See also**
+
+>[**setOffsetX**](#setOffsetXint-offsetX)
+
+<br>
+
+### setPopupAnimationStyle(int animationStyleRes)
+
+设置PopupWindow的动画style，跟普通PopupWindow使用方法一致。**不推荐使用这个方法，转由库的动画方法实现**
+
+<br>
+
+### setPopupFadeEnable(boolean isPopupFadeAnimate)
+
+设置BasePopup是否淡入淡出，实际上就是[**setPopupAnimationStyle**](#setPopupAnimationStyleint-animationStyleRes)的实现。
+
+<br>
+
+### setPopupWindowFullScreen(boolean isFullScreen)
+
+设置BasePopup是否全屏显示（覆盖状态栏），默认为**true**。
+
+<br>
+
+### setOnDismissListener(OnDismissListener onDismissListener)
+
+设置dismiss监听。
+
+<br>
+
+### setOnBeforeShowCallback(OnBeforeShowCallback mOnBeforeShowCallback)
+
+设置BasePopup弹出前的回调。
 
 <br>
