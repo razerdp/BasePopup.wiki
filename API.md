@@ -641,3 +641,69 @@
 
 <br>
 
+### QuickPopupBuilder
+
+提供链式调用生成简单的BasePopup，避免生成过多BasePopup类。
+
+| 方法名 | 作用 |
+| :-- | :-- |
+| **with** | 创建一个QuickPopupBuilder |
+| **contentView** | 设置一个contentView，**传入layoutid** |
+| **width** | 设置BasePopup宽度，`默认WRAP_CONTENT` |
+| **height** | 设置BasePopup高度，`默认WRAP_CONTENT` |
+| **~~wrapContentMode~~** | **已废弃**，~~使用包裹模式，即宽高都为WRAP_CONTENT~~ |
+| **config** | 配置config，详见[**QuickPopupConfig**](#QuickPopupConfig) |
+| **build** | 返回该Builder构建的QuickPopup |
+| **show** | 返回该Builder构建的QuickPopup，并执行[**showPopupWindow**](#showPopupWindow)方法 |
+| **show(View)** | 返回该Builder构建的QuickPopup，并执行[**showPopupWindow(View)**](#showpopupwindowview-anchorview)方法 |
+
+
+实例代码：
+```
+        QuickPopupBuilder.with(getContext())
+                .contentView(R.layout.popup_normal)
+                .config(new QuickPopupConfig()
+                        .gravity(Gravity.RIGHT | Gravity.CENTER_VERTICAL)
+                        .withClick(R.id.tx_1, new View.OnClickListener() {
+                            @Override
+                            public void onClick(View v) {
+                                Toast.makeText(getContext(), "clicked", Toast.LENGTH_LONG).show();
+                            }
+                        }))
+                .show();
+```
+
+<br>
+
+***
+
+<br>
+
+### QuickPopupConfig
+
+提供[**QuickPopupBuilder**](#QuickPopupBuilder)使用的配置类，配置QuickPopup的各类参数。
+
+| 方法名 | 作用 |
+| :-- | :-- |
+| **generateDefault** | 构建默认的QuickPopupConfig |
+| **withShowAnimation** | **@see also** [**setShowAnimation**](#setshowanimationanimation-showanimation) |
+| **withDismissAnimation** | **@see also** [**setDismissAnimation**](#setdismissanimationanimation-dismissanimation) |
+| **withShowAnimator** | **@see also** [**setShowAnimator**](#setshowanimatoranimator-showanimator) |
+| **withDismissAnimator** | **@see also** [**setDismissAnimator**](#setdismissanimatoranimator-dismissanimator) |
+| **dismissListener** | **@see also** [**setOnDismissListener**](#setondismisslistenerondismisslistener-ondismisslistener) |
+| **blurBackground** | **@see also** [**setBlurBackgroundEnable**](#setBlurBackgroundEnableboolean-blurBackgroundEnable) |
+| **blurBackground** | **@see also** [**setBlurBackgroundEnable**](#setblurbackgroundenableboolean-blurbackgroundenable-onbluroptioninitlistener-optioninitlistener) |
+| **withBlurOption** | **@see also** [**setBlurOption**](#setbluroptionpopupbluroption-option) |
+| **withClick** | 设置点击事件，传入contentView响应点击事件的View id |
+| **withClick(int , onclicklistener , boolean)** | 设置点击事件，传入contentView响应点击事件的View id，点击是否dismiss |
+| **fadeInAndOut** | **@see also** [**setPopupFadeEnable**](#setPopupFadeEnableboolean-isPopupFadeAnimate) |
+| **offsetX** | **@see also** [**setOffsetX**](#setOffsetXint-offsetX) |
+| **offsetY** | **@see also** [**setOffsetY**](#setoffsetyint-offsety) |
+| **alignBackground** | **@see also** [**setAlignBackground**](#setalignbackgroundboolean-isalignbackground) |
+| **autoLocated** | **@see also** [**setAutoLocatePopup**](#setautolocatepopupboolean-isautolocatepopup) |
+| **background** | **@see also** [**setBackground**](#setbackgrounddrawable-background) |
+| **backgroundColor** | **@see also** [**setBackgroundColor**](#setbackgroundcolorint-color) |
+| **gravity** | **@see also** [**setPopupGravity**](#setpopupgravityint-popupgravity) |
+| **clipChildren** | **@see also** [**setClipChildren**](#setclipchildrenboolean-clipchildren) |
+| **allowInterceptTouchEvent** | **@see also** [**setAllowInterceptTouchEvent**](#setallowintercepttoucheventboolean-touchable) |
+| **allowInterceptTouchEvent** | **@see also** [**setAllowInterceptTouchEvent**](#setallowintercepttoucheventboolean-touchable) |
