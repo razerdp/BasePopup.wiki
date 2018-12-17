@@ -38,8 +38,8 @@
 | [**setPopupAnimationStyle**](#setPopupAnimationStyleint-animationStyleRes)(int animationStyleRes) | 设置PopupWindow的动画style，跟普通PopupWindow使用方法一致。<br>**不推荐使用这个方法，转由库的动画方法实现** |
 | [**setPopupFadeEnable**](#setPopupFadeEnableboolean-isPopupFadeAnimate)(boolean isPopupFadeAnimate) | 设置BasePopup是否淡入淡出。 |
 | [**setPopupWindowFullScreen**](#setPopupWindowFullScreenboolean-isFullScreen)(boolean isFullScreen) | 设置BasePopup是否全屏显示（覆盖状态栏），默认为true。 |
-| [**setOnDismissListener**](#setOnDismissListener)([**OnDismissListener**](#OnDismissListener) onDismissListener) | 设置dismiss监听。 |
-| [**setOnBeforeShowCallback**](#setOnBeforeShowCallback)([**OnBeforeShowCallback**](#OnBeforeShowCallback) mOnBeforeShowCallback) | 设置BasePopup弹出前的回调。 |
+| [**setOnDismissListener**](#setondismisslistenerondismisslistener-ondismisslistener)([**OnDismissListener**](#OnDismissListener) onDismissListener) | 设置dismiss监听。 |
+| [**setOnBeforeShowCallback**](#setonbeforeshowcallbackonbeforeshowcallback-monbeforeshowcallback)([**OnBeforeShowCallback**](#OnBeforeShowCallback) mOnBeforeShowCallback) | 设置BasePopup弹出前的回调。 |
 
 #### 其他
 
