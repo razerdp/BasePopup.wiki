@@ -615,5 +615,29 @@
     - `isKeyBoardVisible`：键盘是否弹出
     - `offsetResult`：BasePopup默认计算contentView移动到完全可见状态的偏移量
 
+<br>
 
+***
+
+<br>
+
+### PopupBlurOption
+
+针对BasePopup的模糊配置类，允许用户配置BasePopup的各种模糊属性。
+
+| 方法名 | 作用 |
+| :-- | :-- |
+| **setBlurView** | 设置BasePopup弹出时背景模糊的View，**传入为空则无模糊效果** |
+| **setBlurRadius** | 设置BasePopup弹出时背景模糊的程度，`默认值为6`，**传值限定在0~25之间** |
+| **setBlurPreScaleRatio** | 设置BasePopup弹出时背景模糊前的缩放比值，`默认值为0.6`，越接近1则缩放越小，模糊则越接近原图。 |
+| **setBlurInDuration** | 设置BasePopup弹出时背景模糊淡入时间，`默认500` |
+| **setBlurOutDuration** | 设置BasePopup在dismiss时背景模糊淡出时间，`默认500` |
+| **setBlurAsync** | 是否子线程模糊，`默认true` |
+| **setFullScreen** | 是否全背景模糊，`默认true`，如果**setBlurView传值为空，该方法无效**，建议参考[**setBlurBackgroundEnable**](#setblurbackgroundenableboolean-blurbackgroundenable)使用 |
+
+<br>
+
+***
+
+<br>
 
