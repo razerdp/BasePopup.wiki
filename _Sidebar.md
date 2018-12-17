@@ -17,7 +17,7 @@
   
 ### [Api](https://github.com/razerdp/BasePopup/wiki/API)
 
- * [公共方法](https://github.com/razerdp/BasePopup/wiki/API#%E5%85%AC%E5%85%B1%E6%96%B9%E6%B3%95%E6%96%B9%E6%B3%95%E4%B8%8D%E6%8E%92%E5%BA%8F%E8%BF%9B%E8%A1%8C%E5%86%99%E5%88%B0%E5%93%AA%E7%AE%97%E5%88%B0%E5%93%AA_)
+ * [**公共方法**](https://github.com/razerdp/BasePopup/wiki/API#%E5%85%AC%E5%85%B1%E6%96%B9%E6%B3%95%E6%96%B9%E6%B3%95%E4%B8%8D%E6%8E%92%E5%BA%8F%E8%BF%9B%E8%A1%8C%E5%86%99%E5%88%B0%E5%93%AA%E7%AE%97%E5%88%B0%E5%93%AA_)
 
    * [**showPopupWindow**](https://github.com/razerdp/BasePopup/wiki/API#showpopupwindow)
    * [**setPopupGravity**](https://github.com/razerdp/BasePopup/wiki/API#setpopupgravityint-popupgravity)
@@ -48,7 +48,7 @@
    * [**setOnDismissListener**](https://github.com/razerdp/BasePopup/wiki/API#setondismisslistenerondismisslistener-ondismisslistener)
    * [**setOnBeforeShowCallback**](https://github.com/razerdp/BasePopup/wiki/API#setonbeforeshowcallbackonbeforeshowcallback-monbeforeshowcallback)
 
-  * [其他](https://github.com/razerdp/BasePopup/wiki/API#%E5%85%AC%E5%85%B1%E6%96%B9%E6%B3%95%E6%96%B9%E6%B3%95%E4%B8%8D%E6%8E%92%E5%BA%8F%E8%BF%9B%E8%A1%8C%E5%86%99%E5%88%B0%E5%93%AA%E7%AE%97%E5%88%B0%E5%93%AA_)
+  * [**其他**](https://github.com/razerdp/BasePopup/wiki/API#%E5%85%AC%E5%85%B1%E6%96%B9%E6%B3%95%E6%96%B9%E6%B3%95%E4%B8%8D%E6%8E%92%E5%BA%8F%E8%BF%9B%E8%A1%8C%E5%86%99%E5%88%B0%E5%93%AA%E7%AE%97%E5%88%B0%E5%93%AA_)
  
 
 
