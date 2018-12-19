@@ -10,7 +10,7 @@
 | :- | :- |
 | [**showPopupWindow**](#showPopupWindow)() | 弹出BasePopup，无参传入，此时不与anchorView关联。 |
 | [**showPopupWindow**](#showpopupwindowview-anchorview)(View anchorView) | 弹出BasePopup，无参传入，此时跟传入的anchorView关联，默认弹出在anchorView下方，并尝试左侧对齐。 |
-| [**showPopupWindow**](##showpopupwindowint-x-int-y)(int x, int y) | 在指定位置弹出Popup，此时不与anchorView关联。 |
+| [**showPopupWindow**](#showpopupwindowint-x-int-y)(int x, int y) | 在指定位置弹出Popup，此时不与anchorView关联。 |
 |  [**setPopupGravity**](#setpopupgravityint-popupgravity)(int popupGravity) | 指定BasePopup的Gravity。 |
 |  [**setShowAnimation**](#setshowanimationanimation-showanimation)(Animation showAnimation) | 设置弹出BasePopup时的动画，该方法会覆盖[**onCreateShowAnimation**](#onCreateShowAnimation)返回的动画。 |
 | [**setShowAnimator**](#setshowanimatoranimator-showanimator)(Animator showAnimator) | 设置弹出BasePopup时的属性动画，该方法会覆盖[**onCreateShowAnimator**](#onCreateShowAnimator)返回的动画。<li><b>如果时存在showAnimation和showAnimator，BasePopup会抛弃showAnimator，执行showAnimation。</b></li> |
