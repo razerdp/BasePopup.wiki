@@ -22,7 +22,7 @@
 | [**setBlurBackgroundEnable**](#setBlurBackgroundEnableboolean-blurBackgroundEnable)(boolean blurBackgroundEnable) | 设置是否允许BasePopup弹出时模糊背景。 |
 | [**setBlurBackgroundEnable**](#setblurbackgroundenableboolean-blurbackgroundenable-onbluroptioninitlistener-optioninitlistener)(boolean blurBackgroundEnable, OnBlurOptionInitListener optionInitListener) | 设置是否允许BasePopup弹出时模糊背景，同时带有[**OnBlurOptionInitListener**](#OnBlurOptionInitListener) |
 | [**setBlurOption**](#setbluroptionpopupbluroption-option)([**PopupBlurOption**](#PopupBlurOption) option) | 设置BasePopup的模糊配置，模糊配置请参考[**PopupBlurOption**](#PopupBlurOption) |
-| [**setBackgroundColor**](#setbackgroundcolorint-color)(int color) | 设置BasePopup背景颜色，默认颜色**#8f000000**。 |
+| [**setBackgroundColor**](#setbackgroundcolorint-color)(int color) | 设置BasePopup背景颜色，默认颜色 **#8f000000** 。 |
 | [**setBackground**](#setbackgroundint-drawableids)(int drawableIds) | 设置BasePopup背景Drawable，传入resourceId。 |
 | [**setBackground**](#setbackgrounddrawable-background)(Drawable background) | 设置BasePopup背景Drawable。 |
 | [**setAutoShowInputMethod**](#setautoshowinputmethodedittext-edittext-boolean-autoshow)(EditText editText, boolean autoShow) | 设置BasePopup在弹出时是否自动打开输入法。（当存在EditText） |
@@ -102,6 +102,55 @@
 **Demo：**
 
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/anypos/anypos.gif"  height="480"/>
+
+<br>
+
+***
+
+<br>
+
+### update(View anchorView)
+
+参考anchorView更新PopupWindow位置或大小等信息。
+
+ - 该方法跟anchorView关联，即您的gravity，offset等会跟随anchorView变化而变化
+ - **WARN：非常不建议在连续update的情况下使用背景模糊，这会导致较大的性能消耗。**
+
+**Demo：**
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/update/update.gif"  height="480"/>
+
+<br>
+
+***
+
+<br>
+
+### update(int x, int y)
+
+在指定位置更新PopupWindow位置或大小等信息。
+
+ - **WARN：非常不建议在连续update的情况下使用背景模糊，这会导致较大的性能消耗。**
+
+**See also** 
+
+>[**update**](#updateView-anchorView)
+
+<br>
+
+***
+
+<br>
+
+### linkTo(View anchorView)
+
+允许PopupWindow跟某个anchorView关联，其位置，可视性将会跟anchorView同步。
+
+ - **WARN：非常不建议在anchorView频繁变化的情况下使用背景模糊，这会导致较大的性能消耗。**
+
+**Demo：**
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/linkto/linkto.gif"  height="480"/>
 
 <br>
 
@@ -252,7 +301,7 @@
 
 ### setBackgroundColor(int color)
 
-设置BasePopup背景颜色，默认颜色**#8f000000**。
+设置BasePopup背景颜色，默认颜色 **#8f000000** 。
 
 <br>
 
