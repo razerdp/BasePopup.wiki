@@ -132,6 +132,8 @@
 
  - **WARN：非常不建议在连续update的情况下使用背景模糊，这会导致较大的性能消耗。**
 
+**Demo：**
+
 **See also** 
 
 >[**update**](#updateView-anchorView)
