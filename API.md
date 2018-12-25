@@ -503,7 +503,7 @@
 
 设置PopupWindow的背景对齐PopupWindow的方式，请传入 **Gravity** 中的值
   
-  -传入**Gravity.NO_GRAVITY**则意味着不对齐
+  - 传入**Gravity.NO_GRAVITY**则意味着不对齐
   - 该方法仅对背景颜色层有效，对模糊层无效。
 
 <br>
