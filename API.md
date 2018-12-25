@@ -11,8 +11,11 @@
 | [**showPopupWindow**](#showPopupWindow)() | 弹出BasePopup，无参传入，此时不与anchorView关联。 |
 | [**showPopupWindow**](#showpopupwindowview-anchorview)(View anchorView) | 弹出BasePopup，无参传入，此时跟传入的anchorView关联，默认弹出在anchorView下方，并尝试左侧对齐。 |
 | [**showPopupWindow**](#showpopupwindowint-x-int-y)(int x, int y) | 在指定位置弹出Popup，此时不与anchorView关联。 |
+| [**update**](#update)() | 啥都不干，单纯的update，简单的说，就是更新你所设置的所有东西。 |
 | [**update**](#updateView-anchorView)(View anchorView) | 参考anchorView更新PopupWindow位置或大小等信息。 |
 | [**update**](#updateint-x-int-y)(int x, int y) | 在指定位置更新PopupWindow位置或大小等信息。 |
+| [**update**](#updatefloat-width-float-height)(float width, float height) | 更新PopupWindow的宽高 |
+| [**update**](#updateint-x-int-y-float-width-float-height)(int x, int y, float width, float height) | 在指定位置更新PopupWindow位置或大小等信息。 |
 | [**linkTo**](#linkToView-anchorView)(View anchorView) | 允许PopupWindow跟某个anchorView关联，其位置，可视性将会跟anchorView同步。 |
 |  [**setPopupGravity**](#setpopupgravityint-popupgravity)(int popupGravity) | 指定BasePopup的Gravity。 |
 |  [**setShowAnimation**](#setshowanimationanimation-showanimation)(Animation showAnimation) | 设置弹出BasePopup时的动画，该方法会覆盖[**onCreateShowAnimation**](#onCreateShowAnimation)返回的动画。 |
@@ -30,6 +33,7 @@
 | [**setAdjustInputMethod**](#setadjustinputmethodboolean-needadjust)(boolean needAdjust) | 设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整。 |
 | [**setAdjustInputMethod**](#setadjustinputmethodboolean-needadjust-int-flag)(boolean needAdjust, int flag) | 设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整，同时传入softInputMode。 |
 | [**setAlignBackground**](#setAlignBackgroundboolean-isAlignBackground)(boolean isAlignBackground) | 设置BasePopup的背景是否对齐到ContentView所处位置，默认情况下背景铺满整个屏幕。<li>**该方法仅对背景颜色层有效，对模糊层无效。**</li> |
+| [**setAlignBackgroundGravity**](#setAlignBackgroundGravityint-gravity)(int gravity) | 设置PopupWindow的背景对齐PopupWindow的方式，请传入**Gravity**中的值。<li>**该方法仅对背景颜色层有效，对模糊层无效。**</li> |
 | [**setAllowDismissWhenTouchOutside**](#setAllowDismissWhenTouchOutsideboolean-dismissWhenTouchOutside)(boolean dismissWhenTouchOutside) | 设置是否允许点击BasePopup**外部**时触发dismiss。<br>**【注】：此处外部指contentView外。** |
 | [**setAllowInterceptTouchEvent**](#setAllowInterceptTouchEventboolean-touchable)(boolean touchable) | 设置是否允许BasePopup拦截事件，默认拦截。<br>**【注】：如果不拦截事件，则背景层将会被去除（如果存在背景层又可以点击外部，这在交互和逻辑上是冲突的），去除背景层自2.1.0版本开始生效。** |
 | [**setBackPressEnable**](#setBackPressEnableboolean-backPressEnable)(boolean backPressEnable) | 设置BasePopup是否允许返回键dismiss，默认允许。 |
@@ -109,6 +113,24 @@
 
 <br>
 
+### update()
+
+啥都不干，单纯的update，简单的说，就是更新你所设置的所有东西。
+
+ - **WARN：非常不建议在连续update的情况下使用背景模糊，这会导致较大的性能消耗。**
+
+**Demo：**
+
+**See also** 
+
+>[**update**](#updateView-anchorView)
+
+<br>
+
+***
+
+<br>
+
 ### update(View anchorView)
 
 参考anchorView更新PopupWindow位置或大小等信息。
@@ -127,6 +149,42 @@
 <br>
 
 ### update(int x, int y)
+
+在指定位置更新PopupWindow位置或大小等信息。
+
+ - **WARN：非常不建议在连续update的情况下使用背景模糊，这会导致较大的性能消耗。**
+
+**Demo：**
+
+**See also** 
+
+>[**update**](#updateView-anchorView)
+
+<br>
+
+***
+
+<br>
+
+### update(float width, float height)
+
+更新PopupWindow的宽高
+
+ - **WARN：非常不建议在连续update的情况下使用背景模糊，这会导致较大的性能消耗。**
+
+**Demo：**
+
+**See also** 
+
+>[**update**](#updateView-anchorView)
+
+<br>
+
+***
+
+<br>
+
+### update(int x, int y, float width, float height)
 
 在指定位置更新PopupWindow位置或大小等信息。
 
@@ -434,6 +492,25 @@
 **Demo：**
 
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/align/alignbg.gif"  height="480"/> 
+
+<br>
+
+***
+
+<br>
+
+### setAlignBackgroundGravity(int gravity)
+
+设置PopupWindow的背景对齐PopupWindow的方式，请传入 **Gravity** 中的值
+  
+  -传入**Gravity.NO_GRAVITY**则意味着不对齐
+  - 该方法仅对背景颜色层有效，对模糊层无效。
+
+<br>
+
+**Demo：**
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/align/alignbg_plus.gif" height="480"/>
 
 <br>
 
