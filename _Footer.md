@@ -11,6 +11,8 @@ mail：razerdp123@gmail.com
  - [StrokeLayouts](https://github.com/razerdp/StrokeLayouts) 
  - [UnderLineLinearLayout](https://github.com/razerdp/UnderLineLinearLayout)
 
-**交流群：590777418**
+**交流群：590777418** 
+
+>问题：((2|3)&(~3))的值是0
 
 ![](https://github.com/razerdp/FriendCircle/blob/master/qqgroup.png)
