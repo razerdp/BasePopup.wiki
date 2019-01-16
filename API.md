@@ -503,6 +503,7 @@
 
 设置PopupWindow的背景对齐PopupWindow的方式，请传入 **Gravity** 中的值
   
+  - 该方法必须结合`setAlignBackgound()`使用才能生效
   - 传入**Gravity.NO_GRAVITY**则意味着不对齐
   - 该方法仅对背景颜色层有效，对模糊层无效。
   - **注意本方法与[**setPopupGravity**](#setpopupgravityint-popupgravity)所表示的Gravity意义不一样，[**setPopupGravity**](#setpopupgravityint-popupgravity)指的是相对于目标的方位，而本方法则是对齐的边，比如Bottom，指的是蒙层的底边与contentView的底边对齐，就跟RelativeLayout的align一样，从方法名就区分开来了。**
