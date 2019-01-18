@@ -14,6 +14,9 @@ QuickPopupBuilder存在的目的是为了解决简单的PopupWindow展示必须�
    - [**添加配置**](#添加配置)
    - [**点击事件**](#点击事件)
  - [**进阶**](#进阶)
+   - [**点击事件进阶**](#点击事件进阶)
+   - [**自定义QuickPopupConfig**](#自定义QuickPopupConfig)
+   - [**config应用监听：OnConfigApplyListener**](#config应用监听：OnConfigApplyListener)
 
 <br>
 <br>
@@ -67,6 +70,7 @@ QuickPopupBuilder存在的目的是为了解决简单的PopupWindow展示必须�
 <br>
 
 **图示**
+
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/quickpopup/simpleuse1.gif"  height="480"/>
 
 <br>
@@ -91,6 +95,7 @@ QuickPopupBuilder存在的目的是为了解决简单的PopupWindow展示必须�
 <br>
 
 **图示**
+
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/quickpopup/simpleuse2.gif"  height="480"/>
 
 <br>
@@ -161,6 +166,7 @@ QuickPopupConfig允许您添加点击事件。
 <br>
 
 **图示**
+
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/quickpopup/extra1.gif"  height="480"/>
 
 <br>
@@ -195,6 +201,7 @@ QuickPopupConfig允许您添加点击事件。
 <br>
 
 **图示**
+
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/quickpopup/extra2.gif"  height="480"/>
 
 <br>
@@ -229,6 +236,7 @@ QuickPopupConfig允许您添加点击事件。
 <br>
 
 **图示**
+
 <img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/quickpopup/extra3.gif"  height="480"/>
 
 <br>
