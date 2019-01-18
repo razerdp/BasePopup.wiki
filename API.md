@@ -57,11 +57,13 @@
 | [**PopupBlurOption**](#PopupBlurOption) | 针对BasePopup的模糊配置类，允许用户配置BasePopup的各种模糊属性。 |
 | [**QuickPopupBuilder**](#QuickPopupBuilder) | 提供链式调用生成简单的BasePopup，避免生成过多BasePopup类。 |
 | [**QuickPopupConfig**](#QuickPopupConfig) | 提供[**QuickPopupBuilder**](#QuickPopupBuilder)使用的配置类，配置**QuickPopup**的各类参数。 |
-| [**onCreateShowAnimation**](#onCreateShowAnimation) | 该方法决定您的PopupWindow将会以怎样的动画展示出来，返回**null**则不执行动画。 |
-| [**onCreateShowAnimator**](#onCreateShowAnimator) | 该方法决定您的PopupWindow将会以怎样的属性动画展示出来，返回**null**则不执行动画。 |
-| [**onCreateDismissAnimation**](#onCreateDismissAnimation) | 该方法决定您的PopupWindow将会以怎样的动画消失，返回**null**则不执行动画。 |
-| [**onCreateDismissAnimator**](#onCreateDismissAnimator) | 该方法决定您的PopupWindow将会以怎样的属性动画消失，返回**null**则不执行动画。 |
-
+| **onCreateShowAnimation** | 该方法决定您的PopupWindow将会以怎样的动画展示出来，返回**null**则不执行动画。 |
+| **onCreateShowAnimator** | 该方法决定您的PopupWindow将会以怎样的属性动画展示出来，返回**null**则不执行动画。 |
+| **onCreateDismissAnimation** | 该方法决定您的PopupWindow将会以怎样的动画消失，返回**null**则不执行动画。 |
+| **onCreateDismissAnimator** | 该方法决定您的PopupWindow将会以怎样的属性动画消失，返回**null**则不执行动画。 |
+| **onAnchorTop** | 在anchorView上方显示回调，[**setAutoLocatePopup**](#setAutoLocatePopupboolean-isAutoLocatePopup)为true时适用。 |
+| **onAnchorBottom** | 在anchorView下方显示回调，[**setAutoLocatePopup**](#setAutoLocatePopupboolean-isAutoLocatePopup)为true时适用。 |
+| **getPopupWindow** | 获取PopupWindow实例。 |
 
 <br>
 
@@ -791,6 +793,8 @@
 
 ### QuickPopupBuilder
 
+>关于QuickPopupBuilder的详细指引，请查看[**QuickPopupBuilder指引**](https://github.com/razerdp/BasePopup/wiki/QuickPopupBuilder)
+
 提供链式调用生成简单的BasePopup，避免生成过多BasePopup类。
 
 | 方法名 | 作用 |
@@ -828,6 +832,8 @@
 <br>
 
 ### QuickPopupConfig
+
+>关于QuickPopupBuilder的详细指引，请查看[**QuickPopupBuilder指引**](https://github.com/razerdp/BasePopup/wiki/QuickPopupBuilder)
 
 提供[**QuickPopupBuilder**](#QuickPopupBuilder)使用的配置类，配置QuickPopup的各类参数。
 
