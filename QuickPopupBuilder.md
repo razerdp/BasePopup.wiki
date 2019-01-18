@@ -16,7 +16,7 @@ QuickPopupBuilder存在的目的是为了解决简单的PopupWindow展示必须�
  - [**进阶**](#进阶)
    - [**点击事件进阶**](#点击事件进阶)
    - [**自定义QuickPopupConfig**](#自定义QuickPopupConfig)
-   - [**config应用监听：OnConfigApplyListener**](#config应用监听：OnConfigApplyListener)
+   - [**config应用监听：OnConfigApplyListener**](#config应用监听onconfigapplylistener)
 
 <br>
 <br>
