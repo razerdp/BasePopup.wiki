@@ -35,7 +35,7 @@
 | [**setAlignBackground**](#setAlignBackgroundboolean-isAlignBackground)(boolean isAlignBackground) | 设置BasePopup的背景是否对齐到ContentView所处位置，默认情况下背景铺满整个屏幕。<li>**该方法仅对背景颜色层有效，对模糊层无效。**</li> |
 | [**setAlignBackgroundGravity**](#setAlignBackgroundGravityint-gravity)(int gravity) | 设置PopupWindow的背景对齐PopupWindow的方式，请传入**Gravity**中的值。<li>**该方法仅对背景颜色层有效，对模糊层无效。**</li> |
 | [**setAllowDismissWhenTouchOutside**](#setAllowDismissWhenTouchOutsideboolean-dismissWhenTouchOutside)(boolean dismissWhenTouchOutside) | 设置是否允许点击BasePopup**外部**时触发dismiss。<br>**【注】：此处外部指contentView外。** |
-| [**setAllowInterceptTouchEvent**](#setAllowInterceptTouchEventboolean-touchable)(boolean touchable) | 设置是否允许BasePopup拦截事件，默认拦截。<br>**【注】：如果不拦截事件，则背景层将会被去除（如果存在背景层又可以点击外部，这在交互和逻辑上是冲突的），去除背景层自2.1.0版本开始生效。** |
+| [**setAllowInterceptTouchEvent**](#setAllowInterceptTouchEventboolean-touchable)(boolean touchable) | 设置是否允许BasePopup拦截事件，默认拦截。 |
 | [**setBackPressEnable**](#setBackPressEnableboolean-backPressEnable)(boolean backPressEnable) | 设置BasePopup是否允许返回键dismiss，默认允许。 |
 | [**setAutoLocatePopup**](#setAutoLocatePopupboolean-isAutoLocatePopup)(boolean isAutoLocatePopup) | 设置是否允许自动适配BasePopup位置。<br>当传值为true时，BasePopup的适配逻辑如下：**如果当前屏幕不足以完整显示您的BasePopup，则BasePopup会自行移位到其镜像位置。** |
 | [**setClipChildren**](#setClipChildrenboolean-clipChildren)(boolean clipChildren) | 设置BasePopup是否裁剪contentView，默认为true，该方法常与动画配置有关。<li>传入true，contentView则会被裁剪至其绘制边界内，动画如放大动画会受到影响而无法突破其绘制范围。</li><li>传入false，contentView允许突破绘制范围。</li> |
@@ -544,9 +544,9 @@
 
 设置是否允许BasePopup拦截事件，默认拦截。
 
- - 【注】：如果不拦截事件，则背景层将会被去除（如果存在背景层又可以点击外部，这在交互和逻辑上是冲突的），去除背景层自2.1.0版本开始生效。
+ - ~~【注】：如果不拦截事件，则背景层将会被去除（如果存在背景层又可以点击外部，这在交互和逻辑上是冲突的），去除背景层自2.1.0版本开始生效。~~
+ - 【注】：2.1.8-beta6开始，继续支持背景和模糊，黑科技换了个实现方案~DecorView无敌！
 
->在2.1.0之前的版本中，是允许同时拥有背景和不拦截事件的，之所以从2.1.0后去除，是为了跟官方逻辑对齐。受到**FLAG_NOT_TOUCH_MODAL**和**FLAG_WATCH_OUTSIDE_TOUCH**两个window flag的影响，该标志只针对PopupWindow区域内有影响，在2.1.0之前因为采取了黑科技手法所以可以实现并存（每次内部自动addView，导致两重PopupWindow），2.1.0之后决定跟官方保持一致。
 
 <br>
 
