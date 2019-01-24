@@ -38,11 +38,11 @@ Add dependencies to Gradle (Please replace <b>{$latestVersion}</b> with the vers
 
 #### Q&A
 
- - In addition to viewing issues, some common QA or BasePopup design considerations will be collected in the wiki, please see [**Frequently Asked Questions**](https://github.com/razerdp/BasePopup/wiki/%E5 %B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+ - In addition to viewing issues, some common QA or BasePopup design considerations will be collected in the wiki, please see [**Frequently Asked Questions**](https://github.com/razerdp/BasePopup/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
 
 #### Thanks
 
- - Thanks to the open source method of the author of FastBlur: [** source code**] https://github.com/paveldudka/blurring/blob/master/app/src/main/java/com/paveldudka/util/FastBlur.java)
- - Thanks to [**@Guolei1130**](https://github.com/Guolei1130) for bypassing the Api limit. The article address: [**android_p_no_sdkapi_support**](https://github.com/Guolei1130/android_p_no_sdkapi_support )
+ - Thanks to the open source method of the author of FastBlur: [**source code**](https://github.com/paveldudka/blurring/blob/master/app/src/main/java/com/paveldudka/util/FastBlur.java)
+ - Thanks to [**@Guolei1130**](https://github.com/Guolei1130) for bypassing the Api limit. The article address: [**android_p_no_sdkapi_support**](https://github.com/Guolei1130/android_p_no_sdkapi_support)
  - Thank you for your support, your issue or suggestion is my continuous update, I hope we can progress together :)
