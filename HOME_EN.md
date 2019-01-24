@@ -16,7 +16,7 @@ Designed to allow developers to stop paying attention to **PopupWindow** various
  - If you have tried BasePopup before, be sure to read [**Important Version Changes**](https://github.com/razerdp/BasePopup/wiki/%E9%87%8D%E8%A6%81%E7%89%88%E6%9C%AC%E5%8F%98%E6%9B%B4) to understand some destructive feature updates, if it meets the version changes inside, this means you must correct some methods to avoid blocking the normal works. 
  - For more usage, please see the page [**API**](https://github.com/razerdp/BasePopup/wiki/API)
  - Before submitting an issue, please make sure that your question has been queried in the wiki, and after confirming that there is no identical problem, submit it according to the issue template. If you do not follow the issue template, the issue priority will be reduced because the communication will take a lot of time and efficiency. It is much lower than the case of submitting according to the issue template.
- - Examples of this wiki use are [**Basic Use**](https://github.com/razerdp/BasePopup/wiki/%E4%BD%BF%E7%94%A8%E6%) DemoPopup in 96% B9%E6%B3%95#%E6%99%AE%E9%80%9A%E4%BD%BF%E7%94%A8).
+ - Examples of this wiki use DemoPopup in [**Common Useage**](https://github.com/razerdp/BasePopup/wiki/%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95#%E6%99%AE%E9%80%9A%E4%BD%BF%E7%94%A8).
 
 ### Download 
 
