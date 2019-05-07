@@ -17,7 +17,7 @@
 | [**update**](#updatefloat-width-float-height)(float width, float height) | 更新PopupWindow的宽高 |
 | [**update**](#updateint-x-int-y-float-width-float-height)(int x, int y, float width, float height) | 在指定位置更新PopupWindow位置或大小等信息。 |
 | [**linkTo**](#linkToView-anchorView)(View anchorView) | 允许PopupWindow跟某个anchorView关联，其位置，可视性将会跟anchorView同步。 |
-|  [**setPopupGravity**](setpopupgravityGravityMode-mode-int-popupGravity)  | 指定BasePopup的Gravity。（带Gravity模式） |
+|  [**setPopupGravity**](#setpopupgravitygravitymode-mode-int-popupgravity)(GravityMode mode, int popupGravity)  | 指定BasePopup的Gravity。（带参考点模式） |
 |  [**setPopupGravity**](#setpopupgravityint-popupgravity)(int popupGravity) | 指定BasePopup的Gravity。 |
 |  [**setShowAnimation**](#setshowanimationanimation-showanimation)(Animation showAnimation) | 设置弹出BasePopup时的动画，该方法会覆盖[**onCreateShowAnimation**](#onCreateShowAnimation)返回的动画。 |
 | [**setShowAnimator**](#setshowanimatoranimator-showanimator)(Animator showAnimator) | 设置弹出BasePopup时的属性动画，该方法会覆盖[**onCreateShowAnimator**](#onCreateShowAnimator)返回的动画。<li><b>如果时存在showAnimation和showAnimator，BasePopup会抛弃showAnimator，执行showAnimation。</b></li> |
