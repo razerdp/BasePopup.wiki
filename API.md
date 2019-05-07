@@ -564,13 +564,22 @@
 
 <br>
 
-### setAllowInterceptTouchEvent(boolean touchable)
+### ~~setAllowInterceptTouchEvent(boolean touchable)~~
 
-设置是否允许BasePopup拦截事件，默认拦截。
+已废弃，请使用[**setOutSideTouchable**](#setOutSideTouchableboolean-touchable)
 
- - ~~【注】：如果不拦截事件，则背景层将会被去除（如果存在背景层又可以点击外部，这在交互和逻辑上是冲突的），去除背景层自2.1.0版本开始生效。~~
+<br>
+
+***
+
+<br>
+
+### setOutSideTouchable(boolean touchable)
+
+设置是否允许BasePopup外部响应事件，默认拦截。
+
+ - ~~【注】：如果响应事件，则背景层将会被去除（如果存在背景层又可以点击外部，这在交互和逻辑上是冲突的），去除背景层自2.1.0版本开始生效。~~
  - 【注】：2.1.8-beta6开始，继续支持背景和模糊，黑科技换了个实现方案~DecorView无敌！
-
 
 <br>
 
