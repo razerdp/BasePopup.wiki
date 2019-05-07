@@ -49,6 +49,10 @@
 | [**setPopupWindowFullScreen**](#setPopupWindowFullScreenboolean-isFullScreen)(boolean isFullScreen) | 设置BasePopup是否全屏显示（覆盖状态栏），默认为true。 |
 | [**setOnDismissListener**](#setondismisslistenerondismisslistener-ondismisslistener)([**OnDismissListener**](#OnDismissListener) onDismissListener) | 设置dismiss监听。 |
 | [**setOnBeforeShowCallback**](#setonbeforeshowcallbackonbeforeshowcallback-monbeforeshowcallback)([**OnBeforeShowCallback**](#OnBeforeShowCallback) mOnBeforeShowCallback) | 设置BasePopup弹出前的回调。 |
+| [**setMinWidth**](#setMinWidthint-minWidth)(int minWidth) | 设置BasePopup最小宽度。 |
+| [**setMinHeight**](#setMinHeightint-minHeight)(int minHeight) | 设置BasePopup最小高度。 |
+| [**setMaxWidth**](#setMaxWidthint-maxWidth)(int maxWidth) | 设置BasePopup最大宽度。 |
+| [**setMaxHeight**](#setMaxHeightint-maxHeight)(int maxHeight) | 设置BasePopup最大高度。 |
 
 #### 其他
 
@@ -739,6 +743,46 @@
 ### setOnBeforeShowCallback(OnBeforeShowCallback mOnBeforeShowCallback)
 
 设置BasePopup弹出前的回调。
+
+<br>
+
+***
+
+<br>
+
+### setMinWidth(int minWidth)
+
+设置BasePopup最小宽度
+
+<br>
+
+***
+
+<br>
+
+### setMinHeight(int minHeight)
+
+设置BasePopup最小高度
+
+<br>
+
+***
+
+<br>
+
+### setMaxWidth(int maxWidth)
+
+设置BasePopup最大宽度
+
+<br>
+
+***
+
+<br>
+
+### setMaxHeight(int maxHeight)
+
+设置BasePopup最大高度
 
 <br>
 
