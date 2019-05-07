@@ -35,8 +35,9 @@
 | [**setAdjustInputMethod**](#setadjustinputmethodboolean-needadjust-int-flag)(boolean needAdjust, int flag) | 设置BasePopup是否自适应输入法，当输入法弹出时自动让出区域以保证显示完整，同时传入softInputMode。 |
 | [**setAlignBackground**](#setAlignBackgroundboolean-isAlignBackground)(boolean isAlignBackground) | 设置BasePopup的背景是否对齐到ContentView所处位置，默认情况下背景铺满整个屏幕。<li>**该方法仅对背景颜色层有效，对模糊层无效。**</li> |
 | [**setAlignBackgroundGravity**](#setAlignBackgroundGravityint-gravity)(int gravity) | 设置PopupWindow的背景对齐PopupWindow的方式，请传入**Gravity**中的值。<li>**该方法仅对背景颜色层有效，对模糊层无效。**</li> |
-| [**setAllowDismissWhenTouchOutside**](#setAllowDismissWhenTouchOutsideboolean-dismissWhenTouchOutside)(boolean dismissWhenTouchOutside) | 设置是否允许点击BasePopup**外部**时触发dismiss。<br>**【注】：此处外部指contentView外。** |
-| [**~~setAllowInterceptTouchEvent~~**](#setAllowInterceptTouchEventboolean-touchable)(boolean touchable) | 设置是否允许BasePopup拦截事件，默认拦截。<br> **(已废弃，请使用[**setOutSideTouchable**](#setOutSideTouchableboolean-touchable))** |
+| [**~~setAllowDismissWhenTouchOutside~~**](#setAllowDismissWhenTouchOutsideboolean-dismissWhenTouchOutside)(boolean dismissWhenTouchOutside) | **已废弃，请使用[**setOutSideDismiss**](#setOutSideDismissboolean-outSideDismiss)** |
+| [**setOutSideDismiss**](#setOutSideDismissboolean-outSideDismiss)(boolean outSideDismiss) | 设置是否允许点击BasePopup**外部**时触发dismiss。<br>**【注】：此处外部指contentView外。** |
+| [**~~setAllowInterceptTouchEvent~~**](#setAllowInterceptTouchEventboolean-touchable)(boolean touchable) | **(已废弃，请使用[**setOutSideTouchable**](#setOutSideTouchableboolean-touchable))** |
 | [**setOutSideTouchable**](#setOutSideTouchableboolean-touchable)(boolean touchable) | 是否允许BasePopup外部响应事件 <br>**【注】：此处外部指contentView外。** |
 | [**setBackPressEnable**](#setBackPressEnableboolean-backPressEnable)(boolean backPressEnable) | 设置BasePopup是否允许返回键dismiss，默认允许。 |
 | [**setAutoLocatePopup**](#setAutoLocatePopupboolean-isAutoLocatePopup)(boolean isAutoLocatePopup) | 设置是否允许自动适配BasePopup位置。<br>当传值为true时，BasePopup的适配逻辑如下：**如果当前屏幕不足以完整显示您的BasePopup，则BasePopup会自行移位到其镜像位置。** |
@@ -546,7 +547,17 @@
 
 <br>
 
-### setAllowDismissWhenTouchOutside(boolean dismissWhenTouchOutside)
+### ~~setAllowDismissWhenTouchOutside(boolean dismissWhenTouchOutside)~~
+
+已废弃，请使用[**setOutSideDismiss**](#setOutSideDismissboolean-outSideDismiss)
+
+<br>
+
+***
+
+<br>
+
+### setOutSideDismiss(boolean outSideDismiss)
 
 设置是否允许点击BasePopup外部时触发dismiss
 
