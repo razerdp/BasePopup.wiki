@@ -36,7 +36,8 @@
 | [**setAlignBackground**](#setAlignBackgroundboolean-isAlignBackground)(boolean isAlignBackground) | 设置BasePopup的背景是否对齐到ContentView所处位置，默认情况下背景铺满整个屏幕。<li>**该方法仅对背景颜色层有效，对模糊层无效。**</li> |
 | [**setAlignBackgroundGravity**](#setAlignBackgroundGravityint-gravity)(int gravity) | 设置PopupWindow的背景对齐PopupWindow的方式，请传入**Gravity**中的值。<li>**该方法仅对背景颜色层有效，对模糊层无效。**</li> |
 | [**setAllowDismissWhenTouchOutside**](#setAllowDismissWhenTouchOutsideboolean-dismissWhenTouchOutside)(boolean dismissWhenTouchOutside) | 设置是否允许点击BasePopup**外部**时触发dismiss。<br>**【注】：此处外部指contentView外。** |
-| [**setAllowInterceptTouchEvent**](#setAllowInterceptTouchEventboolean-touchable)(boolean touchable) | 设置是否允许BasePopup拦截事件，默认拦截。 |
+| [**~~setAllowInterceptTouchEvent~~**](#setAllowInterceptTouchEventboolean-touchable)(boolean touchable) | 设置是否允许BasePopup拦截事件，默认拦截。<br> **(已废弃，请使用[**setOutSideTouchable**](#setOutSideTouchableboolean-touchable))** |
+| [**setOutSideTouchable**](#setOutSideTouchableboolean-touchable)(boolean touchable) | 是否允许BasePopup外部响应事件 <br>**【注】：此处外部指contentView外。** |
 | [**setBackPressEnable**](#setBackPressEnableboolean-backPressEnable)(boolean backPressEnable) | 设置BasePopup是否允许返回键dismiss，默认允许。 |
 | [**setAutoLocatePopup**](#setAutoLocatePopupboolean-isAutoLocatePopup)(boolean isAutoLocatePopup) | 设置是否允许自动适配BasePopup位置。<br>当传值为true时，BasePopup的适配逻辑如下：**如果当前屏幕不足以完整显示您的BasePopup，则BasePopup会自行移位到其镜像位置。** |
 | [**setClipChildren**](#setClipChildrenboolean-clipChildren)(boolean clipChildren) | 设置BasePopup是否裁剪contentView，默认为true，该方法常与动画配置有关。<li>传入true，contentView则会被裁剪至其绘制边界内，动画如放大动画会受到影响而无法突破其绘制范围。</li><li>传入false，contentView允许突破绘制范围。</li> |
