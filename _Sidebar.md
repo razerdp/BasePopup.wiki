@@ -37,6 +37,7 @@
     * [**setAlignBackground**](https://github.com/razerdp/BasePopup/wiki/API#setalignbackgroundboolean-isalignbackground)
     * [**setAlignBackgroundGravity**](https://github.com/razerdp/BasePopup/wiki/API#setAlignBackgroundGravityint-gravity)
     * [**~~setAllowDismissWhenTouchOutside~~**](https://github.com/razerdp/BasePopup/wiki/API#setallowdismisswhentouchoutsideboolean-dismisswhentouchoutside)
+    * [**setOutSideDismiss**](https://github.com/razerdp/BasePopup/wiki/API#setoutsidedismissboolean-outsidedismiss)
     * [**~~setAllowInterceptTouchEvent~~**](https://github.com/razerdp/BasePopup/wiki/API#setallowintercepttoucheventboolean-touchable)
     * [**setOutSideTouchable**](https://github.com/razerdp/BasePopup/wiki/API#setoutsidetouchableboolean-touchable)
     * [**setBackPressEnable**](https://github.com/razerdp/BasePopup/wiki/API#setbackpressenableboolean-backpressenable)
