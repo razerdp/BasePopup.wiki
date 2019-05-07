@@ -50,6 +50,10 @@
     * [**setPopupWindowFullScreen**](https://github.com/razerdp/BasePopup/wiki/API#setpopupwindowfullscreenboolean-isfullscreen)
     * [**setOnDismissListener**](https://github.com/razerdp/BasePopup/wiki/API#setondismisslistenerondismisslistener-ondismisslistener)
     * [**setOnBeforeShowCallback**](https://github.com/razerdp/BasePopup/wiki/API#setonbeforeshowcallbackonbeforeshowcallback-monbeforeshowcallback)
+    * [**setMinWidth**](https://github.com/razerdp/BasePopup/wiki/API#setMinWidthint-minWidth)
+    * [**setminheight**](https://github.com/razerdp/BasePopup/wiki/API#setminheightint-minheight)
+    * [**setMaxWidth**](https://github.com/razerdp/BasePopup/wiki/API#setmaxwidthint-maxwidth)
+    * [**setMaxHeight**](https://github.com/razerdp/BasePopup/wiki/API#setmaxheightint-maxheight)
 
   * [**其他**](https://github.com/razerdp/BasePopup/wiki/API#%E5%85%B6%E4%BB%96)
 
