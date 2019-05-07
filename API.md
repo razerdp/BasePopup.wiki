@@ -254,6 +254,10 @@
    - GravityMode = ALIGN_TO_ANCHOR_SIDE，此时gravity意味着以anchorView的边为参考点，BasePopup将尝试对齐anchorView的边。
    - GravityMode = RELATIVE_TO_ANCHOR，此时gravity意味着以anchorView整体为参考点，BasePopup将尝试定位到anchorView的某个方位。
 
+**Demo**
+
+<img src="https://github.com/razerdp/Pics/blob/master/BasePopup/wiki/gravity/gravity_mode.gif"  height="480"/>
+
 <br>
 
 ***
