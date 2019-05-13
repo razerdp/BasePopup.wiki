@@ -25,14 +25,80 @@
 | [![Download](https://api.bintray.com/packages/razerdp/maven/BasePopup/images/download.svg) ](https://bintray.com/razerdp/maven/BasePopup/_latestVersion) | [![Download](https://api.bintray.com/packages/razerdp/maven/BasePopup_Candy/images/download.svg) ](https://bintray.com/razerdp/maven/BasePopup_Candy/_latestVersion) |
 
 
+<div align="center">
+<table>
+		<tr>
+			<td rowspan="3" align="center">Compat组件</td>
+			<td align="center"></td>
+			<td align="center">support</td>
+			<td align="center">lifecycle</td>
+			<td align="center">androidx</td>
+			<tr>
+			<td align="center">Release</td>
+			<td align="center">
+				<a href = "https://bintray.com/razerdp/maven/BasePopup-compat-support/_latestVersion">
+                	<img src="https://api.bintray.com/packages/razerdp/maven/BasePopup-compat-support/images/download.svg"/>		
+                </a>
+            </td>
+			<td align="center">
+				<a href = "https://bintray.com/razerdp/maven/BasePopup-compat-lifecycle/_latestVersion">
+                	<img src="https://api.bintray.com/packages/razerdp/maven/BasePopup-compat-lifecycle/images/download.svg"/>		
+                </a>
+			</td>
+			<td align="center">
+				<a href = "https://bintray.com/razerdp/maven/BasePopup-compat-androidx/_latestVersion">
+                	<img src="https://api.bintray.com/packages/razerdp/maven/BasePopup-compat-androidx/images/download.svg"/>		
+                </a>
+			</td>
+			</tr>
+			<tr>
+			<td align="center">Candy</td>
+			<td align="center">
+				<a href = "https://bintray.com/razerdp/maven/BasePopup_Candy-compat-support/_latestVersion">
+                	<img src="https://api.bintray.com/packages/razerdp/maven/BasePopup_Candy-compat-support/images/download.svg"/>		
+                </a>
+			</td>
+			<td align="center">
+				<a href = "https://bintray.com/razerdp/maven/BasePopup_Candy-compat-lifecycle/_latestVersion">
+                	<img src="https://api.bintray.com/packages/razerdp/maven/BasePopup_Candy-compat-lifecycle/images/download.svg"/>		
+                </a>
+			</td>
+			<td align="center">
+				<a href = "https://bintray.com/razerdp/maven/BasePopup_Candy-compat-androidx/_latestVersion">
+                	<img src="https://api.bintray.com/packages/razerdp/maven/BasePopup_Candy-compat-androidx/images/download.svg"/>		
+                </a>
+			</td>
+		</tr>
+			
+</table>
+
+
+
+</div>
+
+
 添加依赖到Gradle（请把<b>{$latestVersion}</b>替换成上面的Jcenter标签所示版本）
 
 ```xml
 	dependencies {
+
+	        //BasePopup主体库
 	        implementation 'com.github.razerdp:BasePopup:{$latestVersion}'
+
+	        //BasePopup support支持库
+	        implementation 'com.github.razerdp:BasePopup-compat-support:{$latestVersion}'
+
+	        //BasePopup lifecycle支持库
+	        implementation 'com.github.razerdp:BasePopup-compat-lifecycle:{$latestVersion}'
+
+	        //BasePopup androidx支持库
+	        implementation 'com.github.razerdp:BasePopup-compat-androidx:{$latestVersion}'
 	        
-	        //candy版本
-	        //implementation 'com.github.razerdp:BasePopup_Candy:{$latestVersion}'
+	        //candy渠道
+		//implementation 'com.github.razerdp:BasePopup_Candy:{$latestVersion}'
+		//implementation 'com.github.razerdp:BasePopup_Candy-compat-support:{$latestVersion}'
+		//implementation 'com.github.razerdp:BasePopup_Candy-compat-lifecycle:{$latestVersion}'
+		//implementation 'com.github.razerdp:BasePopup_Candy-compat-androidx:{$latestVersion}'
 	}
 ```
 
